@@ -1,1 +1,374 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Buddy · UniBuddy</title><meta name="description" content="Buddy on UniBuddy. Backend disabled, NO-GO production."><link rel="canonical" href="/buddy/"><meta http-equiv="refresh" content="0; url=../ai"><script>location.replace("../ai"+location.search+location.hash)</script></head><body><main><h1>Buddy</h1><p>Opening the live UniBuddy Buddy page. <a href="ai">Continue to Buddy</a>.</p></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="light dark" name="color-scheme"/>
+  <meta content="UniBuddy brings university resources and communities together for university students." name="description"/>
+  <title>
+   A little closer to your goals · UniBuddy
+  </title>
+  <link href="assets/icon.svg" rel="icon"/>
+  <link href="manifest.webmanifest" rel="manifest"/>
+  <meta content="#172554" name="theme-color"/>
+  <script src="assets/theme-init.js">
+  </script>
+  <script src="assets/config.js">
+  </script>
+  <link href="assets/home-redesign.css" rel="stylesheet"/>
+  <link href="assets/phase1.css" rel="stylesheet"/>
+  <script defer="" src="assets/phase1.js">
+  </script>
+  <script defer="" src="data/catalogue.js">
+  </script>
+  <script defer="" src="data/eee-curriculum.js">
+  </script>
+  <script defer="" src="assets/university-theme.js?v=20261228-uni54"></script>
+<script defer="" src="assets/phase1-catalogue.js?v=20261228-uni54">
+  </script>
+  <link href="assets/update.css" rel="stylesheet"/>
+  <script defer="" src="assets/update.js?v=20261228-uni54">
+  </script>
+  <link href="assets/site-polish.css?v=20261229-uni95" rel="stylesheet"/>
+  <link href="assets/events-carousel.css?v=20261230-uni121" rel="stylesheet"/>
+  <script defer src="assets/events-carousel.js?v=20261230-uni121"></script>
+  <link href="assets/home-directory.css?v=20261227-allcourses-buddyapp" rel="stylesheet"/>
+  <script defer src="assets/backend-client.js?v=20261227-lane-a">
+  </script>
+  <script defer src="assets/catalogue-totals.js?v=20261231-uni147"></script>
+  <script defer src="assets/site-ui.js?v=20261231-uni147">
+  </script>
+  <script defer src="assets/feature-guard.js">
+  </script>
+   <script src="assets/site-meta.js"></script>
+<link rel="preload" as="image" href="https://unibuddy-bd.vercel.app/assets/generated/home-hero.webp" fetchpriority="high">  <script defer src="data/universities-static.js?v=20261228-phase1"></script>
+   <script defer src="assets/user-context.js?v=20261228-nopreview"></script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="header-inner">
+    <a aria-label="UniBuddy home" class="brand" href="./">
+     <span aria-hidden="true" class="brand-icon"><img src="assets/brand/unibuddy-icon.svg" alt="" width="40" height="40"/></span>
+     <span class="wordmark">
+      Uni<span class="brand-highlight">Buddy</span>
+      <small>
+       Learn better, together
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="desktop-nav ub-icon-nav"><a class="ub-icon-tab" href="./" aria-label="Home" title="Home" aria-current="page"><img class="ub-home-tab-icon" src="assets/brand/home-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/><span class="ub-tab-label">Home</span></a><a class="ub-icon-tab" href="earn" aria-label="UniStudio" title="UniStudio"><img class="ub-uniforge-tab-icon" src="assets/brand/unistudio-icon.svg?v=20261229-uni87" alt="" width="30" height="30"/><span class="ub-tab-label">UniStudio</span></a><a class="ub-icon-tab" href="messages" aria-label="UniChat" title="UniChat"><img class="ub-unichat-tab-icon" src="assets/brand/unichat-icon.svg?v=20261229-uni74" alt="" width="30" height="30"/><span class="ub-tab-label">UniChat</span></a><a class="ub-icon-tab" href="community" aria-label="UniVerse" title="UniVerse"><img class="ub-universe-tab-icon" src="assets/brand/universe-icon.svg?v=20261229-uni74" alt="" width="30" height="30"/><span class="ub-tab-label">UniVerse</span></a><a class="ub-icon-tab" href="ai" aria-label="Ask Buddy" title="Ask Buddy"><img class="ub-buddy-tab-icon" src="assets/brand/buddy-icon-v8.svg" alt="" width="30" height="30"/><span class="ub-tab-label">Ask Buddy</span></a><a class="ub-icon-tab ub-scholar-tab" href="scholar" aria-label="UniScholar" title="UniScholar"><img class="ub-scholar-tab-icon" src="assets/brand/uni-scholar-icon.svg?v=20261228-uni54" alt="" width="30" height="30"/><span class="ub-tab-label">UniScholar</span></a><a class="ub-icon-tab" href="library" aria-label="UniDrive" title="UniDrive"><img class="ub-uniarchive-tab-icon" src="assets/brand/unidrive-icon.svg?v=20261229-uni83" alt="" width="30" height="30"/><span class="ub-tab-label">UniDrive</span></a><a class="ub-icon-tab" href="courses" aria-label="Courses" title="Courses"><img class="ub-courses-tab-icon" src="assets/brand/courses-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/><span class="ub-tab-label">Courses</span></a></nav>
+    <div class="header-actions">
+     <a aria-label="Search UniBuddy" class="header-search ub-icon-btn" href="search" title="Search"><img class="ub-search-btn-icon" src="assets/brand/search-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/></a>
+     <a aria-label="Notifications" class="ub-icon-btn ub-bell" href="notifications" title="Notifications"><img class="ub-notifications-btn-icon" src="assets/brand/notifications-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/></a><button aria-label="Switch color theme" class="theme-toggle" title="Switch color theme" type="button">
+      ◐
+     </button>
+     <a class="header-login ub-icon-btn ub-account-btn" href="login" aria-label="Account" title="Account"><img class="ub-account-btn-icon" src="assets/brand/account-icon.svg?v=20261229-uni80" alt="" width="30" height="30"/></a>
+     <button aria-controls="mobile-menu" aria-expanded="false" class="menu-toggle" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ub-visually-hidden">Menu</span></button>
+    </div>
+   </div>
+   <nav aria-label="Mobile navigation" class="mobile-menu" hidden="" id="mobile-menu">
+    <a aria-current="page" href="./">
+     Home
+    </a>
+    <a href="courses">
+     Courses
+    </a>
+    <a href="universities">
+     Listed Institutions
+    </a>
+    <a href="faculties">
+     Faculties
+    </a>
+    <a href="help">
+     Help
+    </a>
+    <a href="create-video">
+     Create
+    </a>
+    <a href="report">
+     Report an issue
+    </a>
+    <a href="login">
+     Account
+    </a>
+    <a href="search">
+     Search
+    </a>
+    <a href="notifications">
+     Notifications
+    </a>
+    <a href="profile">
+     Profile
+    </a>
+    <a href="shortcuts">
+     Shortcuts
+    </a>
+    <a href="community">
+     Community
+    </a>
+    <a href="messages">
+     Messages
+    </a>
+    <a href="settings">
+     Settings
+    </a>
+    <a href="admin">
+     Admin
+    </a>
+   </nav>
+  </header>
+  <main id="main">
+   <section aria-labelledby="hero-title" class="hero wrap">
+    <div class="hero-copy">
+     <div class="eyebrow">
+      <span class="spark">
+       ✳
+      </span>
+      Your space to grow
+     </div>
+     <h1 id="hero-title">
+      University is better
+      <br/>
+      <em>
+       together.
+      </em>
+     </h1>
+     <p class="hero-lead">
+      Courses, library, community, messages, videos, alumni, storage and Buddy in one welcoming place. Find your faculty, school or college and department, follow your degree courses, and take the next step together.
+     </p>
+     <div class="hero-actions">
+      <a class="button primary" href="courses">
+       Explore all courses
+       <span aria-hidden="true">
+        ›
+       </span>
+      </a>
+      <a class="button secondary" href="#how-it-works">
+       See how it works
+       <span aria-hidden="true">
+        ↓
+       </span>
+      </a>
+     </div>
+     <div class="hero-foot">
+      <span aria-hidden="true" class="avatar-stack">
+       <span>
+        U
+       </span>
+       <span>
+        B
+       </span>
+       <span>
+        ✦
+       </span>
+      </span>
+      <p>
+       <strong>
+        Made for your university journey.
+       </strong>
+       <br/>
+       For students, teachers and alumni.
+      </p>
+     </div>
+    </div>
+    <div class="hero-art campus-illustration"><a class="ub-img-link ub-hero-link" href="courses" aria-label="Browse UniBuddy courses"><img width="1600" height="900" alt="University students with backpacks on a colourful campus" class="hero-campus-art" decoding="async" src="https://unibuddy-bd.vercel.app/assets/generated/home-hero.webp"/></a>
+    </div>
+   </section>
+
+   <section class="wrap ub-home-catalogue" aria-labelledby="home-catalogue-title">
+    <div class="section-heading"><div><p class="section-kicker">Every listed university</p><h2 id="home-catalogue-title">Find your faculty, school or college, department and courses.</h2><p class="ub-faculties-shortcut"><a class="button secondary" href="faculties">Faculties shortcut</a> <a class="button primary" href="academic">Academic catalogue</a></p></div>
+    <p>Every listed university is organised the same way: university, faculty, school or college, department, degree, then course. AIUB is the first pilot university, and the same structure is ready for students at every university. Course lists come from official university pages. Programs without a publicly accessible official list stay honestly pending, with no guessed courses.</p></div>
+    <div class="ub-home-stats" aria-label="Catalogue totals">
+     <div><strong data-ub-count="universities">…</strong><span>universities listed</span></div>
+     <div><strong data-ub-count="faculties">…</strong><span>faculties, schools and colleges</span></div>
+     <div><strong data-ub-count="departments">…</strong><span>departments</span></div>
+     <div><strong data-ub-count="programs">…</strong><span>degree programs</span></div>
+     <div><strong data-ub-count="courses">…</strong><span>courses listed across all universities</span></div>
+     <div><strong data-ub-count="pending">…</strong><span>programs pending official lists</span></div>
+    </div>
+    <p class="ub-allinone-links"><a href="courses">Search all courses</a><a href="universities">Browse universities</a><a href="academic">Open academic catalogue</a></p>
+    <p class="muted">UniBuddy keeps its own university catalogue from official public pages. UniBuddy is independent and is not connected to any university server, database or login system, so records are official-source listed, not university-confirmed.</p>
+   </section>
+   <section class="home-directory wrap" aria-labelledby="directory-title">
+    <div class="directory-heading"><div><p class="section-kicker">Your UniBuddy</p><h2 id="directory-title">Find your space</h2><p>Jump to the tools and communities you need. Some features are not connected yet.</p></div><a href="prelaunch">What’s available <span aria-hidden="true">→</span></a></div>
+    <nav class="directory-grid" aria-label="Explore UniBuddy">
+     <a class="directory-card" href="courses"><span class="directory-visual"><img src="assets/generated/home-courses.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack reaching toward holographic course shelves"/></span><span class="directory-copy"><strong>Courses</strong><small>Search every listed university</small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="universities"><span class="directory-visual"><img src="assets/generated/home-universities.svg" width="800" height="450" loading="lazy" decoding="async" alt="University students with backpacks walking through a colourful university courtyard"/></span><span class="directory-copy"><strong>Listed Institutions</strong><small>Universities and medical colleges directory</small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="community"><span class="directory-visual"><img src="assets/generated/home-community.svg" width="800" height="450" loading="lazy" decoding="async" alt="University students with backpacks talking in a campus community circle"/></span><span class="directory-copy"><strong>UniVerse</strong><small>Connect on campus </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="messages"><span class="directory-visual"><img src="assets/generated/home-messages.svg" width="800" height="450" loading="lazy" decoding="async" alt="University students with backpacks messaging beneath colourful chat bubbles"/></span><span class="directory-copy"><strong>UniChat</strong><small>Conversations </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="ai"><span class="directory-visual"><img src="assets/generated/home-buddy-unique.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack studying at a desk with speech bubbles"/></span><span class="directory-copy"><strong>Ask Buddy</strong><small>Study assistant </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="videos"><span class="directory-visual"><img src="assets/generated/home-videos.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack watching an educational lecture video"/></span><span class="directory-copy"><strong>Videos</strong><small>Watch and learn </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="earn#create"><span class="directory-visual"><img src="assets/generated/home-resources.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack organising study files into colourful folders"/></span><span class="directory-copy"><strong>University resources</strong><small>Create </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="earn"><span class="directory-visual"><img src="assets/generated/home-earn.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student creator with a backpack recording a lesson beside growth charts"/></span><span class="directory-copy"><strong>Creator earnings</strong><small>Not yet available</small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="profile"><span class="directory-visual"><img src="assets/generated/home-profile.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack managing a personal profile at a desk"/></span><span class="directory-copy"><strong>Profile &amp; account</strong><small>Manage your space </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+     <a class="directory-card" href="settings"><span class="directory-visual"><img src="assets/generated/home-settings.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a backpack adjusting colourful accessibility and preference controls"/></span><span class="directory-copy"><strong>Settings</strong><small>Preferences </small></span><span class="directory-arrow" aria-hidden="true">→</span></a>
+    </nav>
+    <p class="directory-note">Personal drive, payments and live AI are not connected. Please don’t upload private information.</p>
+   </section>
+   <section class="ub-showcase wrap" aria-labelledby="showcase-title">
+    <div class="ub-showcase-head"><div><p class="section-kicker">Events and notices</p><h2 id="showcase-title">Campus moments, showcased</h2></div><p>A showcase for university, nationwide, international and platform-wide events, occasions, seminars and important notices. Verified listings will appear here after launch, so nothing here is a live event yet.</p></div>
+    <div class="ub-carousel" data-ub-carousel role="region" aria-roledescription="carousel" aria-label="Events and notices showcase, illustrative scenes">
+     <div class="ub-carousel-track">
+      <article class="ub-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 4" data-title="University seminars and occasions"><img src="assets/generated/carousel-university.svg" width="1400" height="600" loading="eager" fetchpriority="high" decoding="async" alt="University students with backpacks seated in a seminar hall facing a colourful presentation screen"/><div class="ub-slide-copy"><span class="ub-scope" data-scope="university">My university</span><h3>Seminars and campus occasions</h3><p>Department seminars, club occasions and campus programmes from your own university, verified before they are showcased.</p><a class="ub-slide-link" href="community">See community</a></div></article>
+      <article class="ub-slide" role="group" aria-roledescription="slide" aria-label="2 of 4" data-title="Nationwide student occasions"><img src="assets/generated/carousel-nationwide.svg" width="1400" height="600" loading="lazy" decoding="async" alt="University students with backpacks walking into a colourful nationwide campus festival at sunset"/><div class="ub-slide-copy"><span class="ub-scope" data-scope="nationwide">Nationwide</span><h3>Occasions across the country</h3><p>Student festivals, competitions and national occasions open to eligible students, shown by scope and good standing.</p><a class="ub-slide-link" href="universities">Explore universities</a></div></article>
+      <article class="ub-slide" role="group" aria-roledescription="slide" aria-label="3 of 4" data-title="International conferences"><img src="assets/generated/carousel-international.svg" width="1400" height="600" loading="lazy" decoding="async" alt="University students with backpacks gathered around a glowing globe at an international academic conference"/><div class="ub-slide-copy"><span class="ub-scope" data-scope="international">International</span><h3>Conferences beyond borders</h3><p>International conferences, exchanges and research showcases for students who are ready to look further.</p><a class="ub-slide-link" href="alumni">Meet mentors</a></div></article>
+      <article class="ub-slide" role="group" aria-roledescription="slide" aria-label="4 of 4" data-title="Platform-wide important notices"><img src="assets/generated/carousel-notices.svg" width="1400" height="600" loading="lazy" decoding="async" alt="University students with backpacks reading a glowing notice board with blank announcement cards"/><div class="ub-slide-copy"><span class="ub-scope" data-scope="platform">Platform-wide</span><h3>Important notices, clearly shown</h3><p>Launch updates and important platform notices in one calm place, never mixed with your university files.</p><a class="ub-slide-link" href="prelaunch">See launch checklist</a></div></article>
+     </div>
+     <div class="ub-carousel-ui">
+      <button class="ub-carousel-btn" type="button" data-ub-prev aria-label="Previous slide">←</button>
+      <button class="ub-carousel-btn" type="button" data-ub-next aria-label="Next slide">→</button>
+      <button class="ub-carousel-btn" type="button" data-ub-pause aria-label="Pause showcase">❚❚</button>
+      <div class="ub-dots" role="group" aria-label="Choose slide"><button class="ub-dot" type="button" aria-label="Slide 1: University seminars" aria-current="true"></button><button class="ub-dot" type="button" aria-label="Slide 2: Nationwide occasions"></button><button class="ub-dot" type="button" aria-label="Slide 3: International conferences"></button><button class="ub-dot" type="button" aria-label="Slide 4: Platform-wide notices"></button></div>
+      <span class="ub-counter" data-ub-counter aria-hidden="true">1 / 4</span><div class="ub-progress" aria-hidden="true"><span></span></div>
+     </div>
+     <p class="ub-visually-hidden" data-ub-status aria-live="polite"></p>
+    </div>
+   </section>
+   <section class="pillars wrap" id="how-it-works">
+    <div class="section-heading">
+     <div>
+      <p class="section-kicker">
+       A better way to learn
+      </p>
+      <h2>
+       Less searching. More learning.
+      </h2>
+     </div>
+     <p>
+      A calm place to find course information and, eventually, share useful resources.
+     </p>
+    </div>
+    <div class="cards">
+     <article class="feature-card">
+      <a class="pillar-visual" href="courses" aria-label="Explore catalogue"><img src="assets/generated/home-study.svg" width="800" height="450" loading="lazy" decoding="async" alt="University student with a yellow backpack browsing ordered course shelves"/></a>
+      <span class="card-number">
+       01 / STUDY
+      </span>
+      <h3>
+       Your courses, in order.
+      </h3>
+      <p>
+       Search every listed university by faculty, school or college, department, degree and semester, starting with your own.
+      </p>
+      <a href="courses">
+       Explore catalogue
+       <span class="arrow">
+        ›
+       </span>
+      </a>
+     </article>
+     <article class="feature-card">
+      <a class="pillar-visual" href="earn#create" aria-label="Create"><img src="assets/generated/home-share.svg" width="800" height="450" loading="lazy" decoding="async" alt="University students with backpacks sharing handwritten study notes"/></a>
+      <span class="card-number">
+       02 / SHARE
+      </span>
+      <h3>
+       Knowledge goes further.
+      </h3>
+      <p>
+       Resource uploads are planned but are not connected in this.
+      </p>
+      <a href="earn#create">
+       Create
+       <span class="arrow">
+        ›
+       </span>
+      </a>
+     </article>
+     <article class="feature-card">
+      <a class="pillar-visual" href="prelaunch" aria-label="View launch checklist"><img src="assets/generated/home-trust.svg" width="800" height="450" loading="lazy" decoding="async" alt="University students with backpacks inside a welcoming library"/></a>
+      <span class="card-number">
+       03 / TRUST
+      </span>
+      <h3>
+       Built with care.
+      </h3>
+      <p>
+       Account access and university isolation must be verified before launch.
+      </p>
+      <a href="prelaunch">
+       View launch checklist
+       <span class="arrow">
+        ›
+       </span>
+      </a>
+     </article>
+    </div>
+   </section>
+   <section class="wrap pillars" id="all-in-one">
+    <div class="section-heading"><div><p class="section-kicker">One account, one index</p><h2>All-in-one, designed to reduce copies.</h2></div><div><p>UniBuddy is designed so courses, library, community, messages, videos, alumni, personal storage and Buddy AI share one account and one file index. When connected, one upload can serve your library, Buddy citations, community and search, so you download once and store once instead of keeping copies in many apps. The aim is fewer copies to manage across separate apps.</p><p class="ub-allinone-links"><a href="ai#buddy-planning">See how Buddy plans</a><a href="library">Open library</a><a href="courses">Browse courses</a></p><p class="muted">accounts, uploads, downloads and live AI are not connected yet.</p></div></div>
+   </section>
+   <section class="launch wrap">
+    <div aria-hidden="true" class="launch-symbol">
+     ◆
+    </div>
+    <div>
+     <p class="section-kicker">
+      Starting small, thinking big
+     </p>
+     <h2>
+      Thoughtfully built for your campus.
+     </h2>
+     <p>
+      Fourteen universities are listed with official-source faculties, schools, colleges, departments, degrees and courses. Resource access and permissions are not yet connected.
+     </p>
+    </div>
+    <a class="button light" href="prelaunch">
+     Our launch plan
+     <span class="arrow">
+      ›
+     </span>
+    </a>
+   </section>
+</main>
+  <footer class="site-footer">
+   <div class="footer wrap">
+    <div>
+     <a aria-label="UniBuddy home" class="brand footer-brand" href="./">
+      <span aria-hidden="true" class="brand-icon"><img src="assets/brand/unibuddy-icon.svg" alt="" width="40" height="40"/></span>
+      <span class="wordmark">
+       Uni<span class="brand-highlight">Buddy</span>
+       <small>
+        Learn better, together
+       </small>
+      </span>
+     </a>
+     <p>
+      A little closer to your goals, together.
+     </p>
+    </div>
+    <nav aria-label="Footer navigation" class="footer-links ub-footer-cols"><div class="ub-footer-col"><h3>Study</h3><a href="courses">Courses</a><a href="library">UniDrive</a><a href="scholar">UniScholar</a><a href="cite">Citations</a><a href="universities">Listed Institutions</a><a href="faculties">Faculties</a><a href="academic">Academic catalogue</a><a href="exam-mode">Exam mode</a></div><div class="ub-footer-col"><h3>You</h3><a href="dashboard">Dashboard</a><a href="saved">Saved</a><a href="request-board">My requests</a><a href="create-video">Create</a><a href="notifications">Notifications</a><a href="profile">Profile</a><a href="settings">Settings</a></div><div class="ub-footer-col"><h3>UniVerse</h3><a href="community">UniVerse</a><a href="messages">UniChat</a><a href="videos">Videos</a><a href="events">Events</a><a href="alumni">Alumni and mentors</a><a href="ai">Ask Buddy</a></div><div class="ub-footer-col"><h3>Support</h3><a href="help">Help</a><a href="report">Report an issue</a><a href="prelaunch">Launch checklist</a><a href="shortcuts">Shortcuts</a><a href="welcome">Welcome</a><a href="search">Search</a></div></nav>
+   </div>
+   <div class="footer-bottom wrap">
+    <span>
+     © UniBuddy
+    </span>
+    <a href="privacy">Privacy</a><a href="terms">Terms</a><a href="policies">Policies</a><a href="transparency">Transparency</a>
+    <span>
+     Designed with students in mind.
+    </span>
+   </div>
+  </footer>
+  <a aria-label="Buddy (not connected to AI)" class="floating-ai" href="ai">Buddy</a>
+  <nav aria-label="Bottom navigation" class="bottom-nav">
+   <a href="./">
+    Home
+   </a>
+   <a href="courses">
+    Courses
+   </a>
+   <a href="earn#create">
+    Upload
+   </a>
+   <a href="ai">
+    Ask Buddy
+   </a>
+   <a href="profile">
+    Profile
+   </a>
+  </nav>
+ </body>
+</html>
