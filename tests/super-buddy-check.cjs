@@ -27,7 +27,7 @@ const models = require('../buddy/models/buddy-models.js');
 ok(JSON.stringify(models).includes('Super Buddy') || read('buddy/models/buddy-models.js').includes("name: 'Super Buddy'"), 'preview models');
 ok(fs.existsSync('buddy/models/prompts/super-buddy.md'), 'prompt file');
 ok(read('docs/SUPER_BUDDY.md').includes('fifth canonical'), 'doc');
-ok(read('assets/catalogue-totals.js').includes("const BUILD = 'uni145'"), 'build marker');
+ok(read('assets/catalogue-totals.js').includes("const BUILD = 'uni147'"), 'build marker');
 ok(read('assets/site-ui.js').includes('Super Buddy'), 'search index');
 console.log(`super-buddy: ${checks - failures}/${checks} checks passed`);
 process.exit(failures ? 1 : 0);

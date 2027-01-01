@@ -14,7 +14,7 @@
 // render, so the footer count is still the real catalogue count.
 (() => {
   'use strict';
-  const BUILD = 'uni145';
+  const BUILD = 'uni147';
   const format = value => Number(value).toLocaleString('en-US');
   window.UniBuddy_FORMAT_COUNT = format;
 

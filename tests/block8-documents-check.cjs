@@ -15,14 +15,14 @@ for (const [name, doc] of [['block8', block8], ['latest', latest], ['plan', plan
   check(name + ' UniStudio', doc.includes('UniStudio'));
   check(name + ' NO-GO', doc.includes('NO-GO'));
 }
-check('block8 buddy .88', block8.includes('Buddy .88') && block8.includes('860'));
+check('block8 buddy .99', block8.includes('Buddy .99') && block8.includes('970'));
 check('block8 listed 285', block8.includes('285 visible'));
 check('block8 drive guardrail', block8.includes('nothing is shared'));
 check('block8 checker prep', block8.includes('Final checker preparation'));
-check('status uni143 entry', status.startsWith('## 2026-12-31 Uni143'));
-check('readme uni143', readme.includes('uni143') && readme.includes('16,887'));
-check('build marker', read('assets/catalogue-totals.js').includes("const BUILD = 'uni143'"));
-check('public build marker', read('public/assets/catalogue-totals.js').includes("const BUILD = 'uni143'"));
+check('status uni147 entry', status.startsWith('## 2026-12-31 Uni147'));
+check('readme uni147', readme.includes('uni147') && readme.includes('16,887'));
+check('build marker', read('assets/catalogue-totals.js').includes("const BUILD = 'uni147'"));
+check('public build marker', read('public/assets/catalogue-totals.js').includes("const BUILD = 'uni147'"));
 check('security.txt', fs.existsSync(path.join(root, '.well-known/security.txt')));
 console.log(`block8-documents ${pass}/${pass + fail}`);
 process.exit(fail ? 1 : 0);

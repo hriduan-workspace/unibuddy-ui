@@ -1,16 +1,11 @@
-# Complete Update Plan notes — 31 Dec 2026 (uni139)
+# UniBuddy Complete Update Plan Notes — 31 Dec 2026 (uni147)
 
-The Complete Update Plan phases 0–12 and the 15 core guidelines remain the anchors. These notes record where the 72-hour run (29 Dec 2026 15:42 to 1 Jan 2027 15:42 Asia/Dhaka) stands against them.
+Live build uni147 on Vercel, Cloudflare Pages and GitHub Pages. Catalogue: 14 institutions, 75 faculties, schools and colleges, 213 departments, 396 programs, 16,887 courses, 35 pending, 336 partial. Counts compute dynamically from canonical catalogue data.
+Listed Institutions: 285 visible, division recorded 119, UGC accreditation 178, BAETE programme accreditation 18 programme-level only, open credit 1. National University colleges hidden and reversible. Listed Institutions dead-ends at course lists; files only through Academic Catalogue and Faculties.
+Own-system only: no university server, database, login or domain connection. Login recorded academic mail only (.edu, .edu.bd, .ac.bd exact per institution). Folder order Mid and Final first; Handwritten, Slides, Books, Links, Other, Classes inside both; Classes owner or teachers only.
+Names: Buddy, DevBuddy, WriteBuddy, StudyBuddy, Super Buddy; UniStudio, UniChat, UniVerse, UniScholar, UniDrive, Listed Institutions; formats Pulse, Sparks, Waves, Signals.
+Next-72 Blocks 1-7 done: documents/deck, enforcing CSP and source coverage 15,035/15,035, Listed Institutions official data, hosted QA preparation, accounts/upload staged contracts, Super Buddy benchmark/retrieval design, closed AIUB pilot readiness. Block 8 is this final checker/documents refresh. Hosted QA execution still needs founder disposable inputs.
+Buddy .99 synthetic only: 970 examples per original model, 140 Super Buddy, heldout97 29/29, main 57/57, server 10/10. No generative model trained or connected. Super Buddy expert in everything, planned combined power plus more, hypothesis untested, no market-best claim before proper testing and benchmarking.
+Status NO-GO: backend disabled, all 10 feature flags false, URLs and keys empty, hosted isolation rerun required. No real login, upload, posting, messaging, drive, payment, native app or live Buddy answer proven. Nothing is shared and no Drive permission is changed.
 
-- Block 1 own-system edu-mail-only: done uni107–uni109. Catalogue stays inside UniBuddy; no university server or database connection.
-- Block 2 frontend remaining: done uni108 onward; founder real-phone acceptance still separate.
-- Block 3 catalogue official public completion: closed source-exhausted uni133 at 16,887 courses, 35 pending, 336 partial. Recheck only on new official lists or monthly refresh.
-- Block 4 accessibility, performance, security: CSP report-only with parity uni134, inline scripts out, security.txt, UniScholar guard. Enforcing CSP, catalogue split and full accessibility evidence remain.
-- Block 5 Phase 2 QA isolation: local synthetic proof 35/35 PASS; hosted disposable rerun blocked on founder project inputs, required before launch.
-- Block 6 contract hardening: complete uni135–uni137, unmounted, flags off.
-- Block 7 Buddy live readiness: contracts complete uni138, synthetic only, no generative model, no external AI contact.
-- Block 8 documents and final checker: repository docs refreshed uni139; guidelines, reports, presentation and Drive refresh remain a local package until exact founder Drive order; final full checker retest owed.
-
-Names stay UniStudio, UniChat, UniVerse, UniScholar, UniDrive and Listed Institutions. Status stays NO-GO until hosted isolation passes.
-
-Launch order stays: hosted isolation proof, accounts with recorded academic mail and role approval, upload quarantine and rights lanes, closed AIUB pilot catalogue plus course files, then UniChat, then UniVerse, money and native apps last.
+Blocks 1-7 done as preparation/contracts/design; Block 8 documents/checker refresh uni147. Launch gates remain hosted isolation, role approval, quarantine, moderation/legal/ops, deletion/export, backup restore.

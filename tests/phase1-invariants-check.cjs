@@ -176,7 +176,7 @@ ok(chromeCss.includes('env(safe-area-inset-bottom)'), 'safe-area insets');
 ok(/prefers-reduced-motion:reduce\)\{\s*\.site-header,\.bottom-nav/.test(chromeCss), 'reduced motion chrome');
 ok(!/facebook/i.test(chromeJs + chromeCss), 'no copied Facebook branding in chrome');
 for (const f of ['index.html', 'courses.html', 'ai.html', 'messages.html', 'earn.html']) {
-  ok(read(f).includes('site-ui.js?v=20261231-uni145'), `${f} mobile chrome js cache-bust`);
+  ok(read(f).includes('site-ui.js?v=20261231-uni147'), `${f} mobile chrome js cache-bust`);
   ok(read(f).includes('site-polish.css?v=20261229-uni95'), `${f} mobile chrome css cache-bust`);
 }
 ok(read('public/assets/site-ui.js') === chromeJs, 'public site-ui parity');

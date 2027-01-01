@@ -101,7 +101,7 @@ for (const prefix of ['', 'public/']) {
     ok(!html.includes('<a href="earn#create">Create</a>'), `${prefix}${page} footer Create not earn#create`);
     ok(!/<a href="help">\s*Help\s*<\/a>\s*<a href="earn#create">\s*Create\s*<\/a>/.test(html),
       `${prefix}${page} menu Create not earn#create`);
-    if (html.includes('site-ui.js')) ok(html.includes('site-ui.js?v=20261231-uni145'),
+    if (html.includes('site-ui.js')) ok(html.includes('site-ui.js?v=20261231-uni147'),
       `${prefix}${page} site-ui cache-bust uni121`);
   }
 }

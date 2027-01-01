@@ -164,9 +164,9 @@ for (const pre of ['', 'public/']) {
   const uni = read(pre + 'universities.html');
   ok(uni.includes('id="institutionReset"') && uni.includes('Reset search and filters'), pre + 'reset button');
   ok(uni.includes('id="institutionFilterNote"'), pre + 'filter note element');
-  ok(uni.includes('hierarchy.js?v=20261231-uni145'), pre + 'uni145 hierarchy cache-bust');
-  ok(uni.includes('institutions-registry.js?v=20261231-uni145'), pre + 'uni145 registry cache-bust');
-  ok(uni.includes('institutions-meta.js?v=20261231-uni145'), pre + 'uni145 meta cache-bust');
+  ok(uni.includes('hierarchy.js?v=20261231-uni147'), pre + 'uni147 hierarchy cache-bust');
+  ok(uni.includes('institutions-registry.js?v=20261231-uni147'), pre + 'uni147 registry cache-bust');
+  ok(uni.includes('institutions-meta.js?v=20261231-uni147'), pre + 'uni147 meta cache-bust');
 }
 for (const pre of ['', 'public/']) {
   const uni = read(pre + 'universities.html');
@@ -179,7 +179,7 @@ for (const pre of ['', 'public/']) {
   ok(polish.includes('.ub-select-options.ub-select-portal{max-width:calc(100vw - 24px)}'), pre + 'portal list viewport cap');
   const ui2 = read(pre + 'assets/site-ui.js');
   ok(ui2.includes('Math.min(300, window.innerWidth * 0.88)'), pre + 'dropdown place uses real list width');
-  ok(uni.includes('site-ui.js?v=20261231-uni145'), pre + 'uni145 site-ui cache-bust');
+  ok(uni.includes('site-ui.js?v=20261231-uni147'), pre + 'uni147 site-ui cache-bust');
   ok(uni.includes('BAETE programme') && uni.includes('IEB (BAETE programme)'), pre + 'programme-level accreditation labels');
 }
 for (const rel of ['assets/hierarchy.js', 'assets/institutions-meta.js',
