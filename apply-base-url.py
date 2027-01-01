@@ -6,7 +6,7 @@ cfg = json.load(open(os.path.join(ROOT, "site.config.json")))
 base = cfg["base_url"].rstrip("/") + cfg.get("base_path", "/")
 KNOWN = ["https://unibuddy-bd.vercel.app/", "https://unibuddy-bd.pages.dev/",
          "https://hriduan-academic.github.io/UniBuddy/",
-         "https://rdxsiam717-bot.github.io/unibuddy-ui/"]
+         "https://rdxsiam717-bot.github.io/unibuddy-ui/", "https://hriduan-workspace.github.io/unibuddy-ui/"]
 changed = []
 for dp, _, fns in os.walk(ROOT):
     if "/docs" in dp or "/buddy/data" in dp:

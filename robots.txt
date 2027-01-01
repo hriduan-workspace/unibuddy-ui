@@ -53,4 +53,4 @@ Disallow: /create-links.html
 Disallow: /create-announcement.html
 Disallow: /search.html
 Disallow: /prelaunch.html
-Sitemap: https://rdxsiam717-bot.github.io/unibuddy-ui/sitemap.xml
+Sitemap: https://hriduan-workspace.github.io/unibuddy-ui/sitemap.xml

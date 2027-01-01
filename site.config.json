@@ -1,1 +1,5 @@
-{"base_path":"/unibuddy-ui/","base_url":"https://rdxsiam717-bot.github.io","note":"One-place public URL switch. Later custom domain: set base_url to the domain origin and base_path to /, then run python3 apply-base-url.py and redeploy."}
+{
+ "base_path": "/unibuddy-ui/",
+ "base_url": "https://hriduan-workspace.github.io",
+ "note": "One-place public URL switch. Later custom domain: set base_url to the domain origin and base_path to /, then run python3 apply-base-url.py and redeploy."
+}

@@ -1,4 +1,4 @@
-Contact: https://rdxsiam717-bot.github.io/unibuddy-ui/security
+Contact: https://hriduan-workspace.github.io/unibuddy-ui/security
 Expires: 2027-06-30T00:00:00.000Z
-Canonical: https://rdxsiam717-bot.github.io/unibuddy-ui/.well-known/security.txt
+Canonical: https://hriduan-workspace.github.io/unibuddy-ui/.well-known/security.txt
 Preferred-Languages: en, bn
