@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="light dark" name="color-scheme"/>
+  <meta content="Search scholarly papers and journals inside UniScholar." name="description"/>
+  <title>UniScholar · UniBuddy</title>
+  <link href="assets/icon.svg" rel="icon"/>
+  <link rel="preconnect" href="https://api.crossref.org" crossorigin/>
+  <link rel="preconnect" href="https://api.openalex.org" crossorigin/>
+  <link href="manifest.webmanifest" rel="manifest"/>
+  <meta content="#172554" name="theme-color"/>
+  <script src="assets/theme-init.js">
+  </script>
+  <script src="assets/config.js">
+  </script>
+  <link href="assets/home-redesign.css" rel="stylesheet"/>
+  <link href="assets/phase1.css" rel="stylesheet"/>
+  <script defer="" src="assets/phase1.js">
+  </script>
+  <link href="assets/update.css" rel="stylesheet"/>
+  <script defer="" src="assets/update.js?v=20261228-uni54">
+  </script>
+  <link href="assets/site-polish.css?v=20261229-uni95" rel="stylesheet"/>
+  <script defer src="assets/backend-client.js?v=20261227-lane-a">
+  </script>
+  <script defer src="assets/catalogue-totals.js?v=20261231-uni145"></script>
+  <script defer src="assets/site-ui.js?v=20261231-uni145">
+  </script>
+  <script defer src="assets/feature-guard.js">
+  </script>
+   <script src="assets/site-meta.js"></script>
+   <link href="assets/scholar.css?v=20261228-uni54" rel="stylesheet"/>
+  <script defer src="assets/scholar.js?v=20261228-uni54"></script>
+ <link rel="stylesheet" href="assets/inline-extracted.css?v=20261231-uni145">
+</head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="header-inner">
+    <a aria-label="UniBuddy home" class="brand" href="./">
+     <span aria-hidden="true" class="brand-icon"><img src="assets/brand/unibuddy-icon.svg" alt="" width="40" height="40"/></span>
+     <span class="wordmark">
+      Uni<span class="brand-highlight">Buddy</span>
+      <small>
+       Learn better, together
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="desktop-nav ub-icon-nav"><a class="ub-icon-tab" href="./" aria-label="Home" title="Home"><img class="ub-home-tab-icon" src="assets/brand/home-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/><span class="ub-tab-label">Home</span></a><a class="ub-icon-tab" href="earn" aria-label="UniStudio" title="UniStudio"><img class="ub-uniforge-tab-icon" src="assets/brand/unistudio-icon.svg?v=20261229-uni87" alt="" width="30" height="30"/><span class="ub-tab-label">UniStudio</span></a><a class="ub-icon-tab" href="messages" aria-label="UniChat" title="UniChat"><img class="ub-unichat-tab-icon" src="assets/brand/unichat-icon.svg?v=20261229-uni74" alt="" width="30" height="30"/><span class="ub-tab-label">UniChat</span></a><a class="ub-icon-tab" href="community" aria-label="UniVerse" title="UniVerse"><img class="ub-universe-tab-icon" src="assets/brand/universe-icon.svg?v=20261229-uni74" alt="" width="30" height="30"/><span class="ub-tab-label">UniVerse</span></a><a class="ub-icon-tab" href="ai" aria-label="Ask Buddy" title="Ask Buddy"><img class="ub-buddy-tab-icon" src="assets/brand/buddy-icon-v8.svg?v=20261227-smoothfix" alt="" width="30" height="30"/><span class="ub-tab-label">Ask Buddy</span></a><a class="ub-icon-tab ub-scholar-tab" href="scholar" aria-current="page" aria-label="UniScholar" title="UniScholar"><img class="ub-scholar-tab-icon" src="assets/brand/uni-scholar-icon.svg?v=20261228-uni54" alt="" width="30" height="30"/><span class="ub-tab-label">UniScholar</span></a><a class="ub-icon-tab" href="library" aria-label="UniDrive" title="UniDrive"><img class="ub-uniarchive-tab-icon" src="assets/brand/unidrive-icon.svg?v=20261229-uni83" alt="" width="30" height="30"/><span class="ub-tab-label">UniDrive</span></a><a class="ub-icon-tab" href="courses" aria-label="Courses" title="Courses"><img class="ub-courses-tab-icon" src="assets/brand/courses-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/><span class="ub-tab-label">Courses</span></a></nav>
+    <div class="header-actions">
+     <a aria-label="Search UniBuddy" class="header-search ub-icon-btn" href="search" title="Search"><img class="ub-search-btn-icon" src="assets/brand/search-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/></a>
+     <a aria-label="Notifications" class="ub-icon-btn ub-bell" href="notifications" title="Notifications"><img class="ub-notifications-btn-icon" src="assets/brand/notifications-icon.svg?v=20261229-uni77" alt="" width="30" height="30"/></a><button aria-label="Switch color theme" class="theme-toggle" title="Switch color theme" type="button">
+      ◐
+     </button>
+     <a class="header-login ub-icon-btn ub-account-btn" href="login" aria-label="Account" title="Account"><img class="ub-account-btn-icon" src="assets/brand/account-icon.svg?v=20261229-uni80" alt="" width="30" height="30"/></a>
+     <button aria-controls="mobile-menu" aria-expanded="false" class="menu-toggle" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ub-visually-hidden">Menu</span></button>
+    </div>
+   </div>
+   <nav aria-label="Mobile navigation" class="mobile-menu" hidden="" id="mobile-menu">
+    <a href="./">
+     Home
+    </a>
+    <a href="courses">
+     Courses
+    </a>
+    <a href="universities">
+     Listed Institutions
+    </a>
+    <a href="faculties">
+     Faculties
+    </a>
+    <a href="help">
+     Help
+    </a>
+    <a href="create-video">
+     Create
+    </a>
+    <a href="report">
+     Report an issue
+    </a>
+    <a href="login">
+     Account
+    </a>
+    <a href="search">
+     Search
+    </a>
+    <a href="notifications">
+     Notifications
+    </a>
+    <a href="profile">
+     Profile
+    </a>
+    <a href="shortcuts">
+     Shortcuts
+    </a>
+    <a href="community">
+     Community
+    </a>
+    <a href="messages">
+     Messages
+    </a>
+    <a href="settings">
+     Settings
+    </a>
+    <a href="admin">
+     Admin
+    </a>
+   </nav>
+  </header>
+  <main id="main">
+   <section class="wrap ub-scholar-hero">
+    <p class="section-kicker">UniScholar</p>
+    <h1>Find the research. <span class="ub-grad">Cite it with confidence.</span></h1>
+    <p class="ub-scholar-lead">Search by topic, title, author or DOI. See authors, year, venue and citations, open open-access full text, cite in any style and save papers on this device. <a href="cite">UniBuddy Citations</a></p>
+   </section>
+   <section class="wrap">
+    <div class="ub-scholar-panel">
+     <div class="ub-scholar-tabs" role="tablist" aria-label="Scholar search type">
+      <button type="button" class="ub-scholar-tab ub-scholar-mode" data-scholar-tab="papers" aria-selected="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 13h5M10 17h5"/></svg><span class="ub-scholar-mode-copy"><strong>Papers</strong><small>Research articles</small></span></button>
+      <button type="button" class="ub-scholar-tab ub-scholar-mode" data-scholar-tab="journals" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h13a1 1 0 0 1 1 1v15H6a2 2 0 0 1-2-2z"/><path d="M4 18a2 2 0 0 1 2-2h13M8 8h7"/></svg><span class="ub-scholar-mode-copy"><strong>Journals</strong><small>Venues and issues</small></span></button>
+      <button type="button" class="ub-scholar-tab ub-scholar-mode" data-scholar-tab="authors" aria-selected="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c.7-3.2 3-5 6-5s5.3 1.8 6 5"/><path d="M16 5.5a3.5 3.5 0 0 1 0 6.4M18.5 15.4c1.7.7 2.8 2.2 3.2 4.6"/></svg><span class="ub-scholar-mode-copy"><strong>Authors</strong><small>Researcher profiles</small></span></button>
+     </div>
+     <form id="scholarForm" class="ub-scholar-search" role="search">
+      <svg class="ub-scholar-search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="scholarQuery" type="search" autocomplete="off" placeholder="Search papers, journals, authors or a DOI" aria-label="Search papers and journals"/>
+      <button class="ub-scholar-go" type="submit"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span>Search</span></button>
+     </form>
+     <details class="ub-scholar-advanced">
+      <summary><span>Advanced search</span><small>Exact phrase, author, title, venue and DOI</small></summary>
+      <div class="ub-scholar-filters">
+       <label>Exact phrase<input id="scholarPhrase" type="text" placeholder="exact words together"/></label>
+       <label>Author<input id="scholarAuthor" type="text" placeholder="author name"/></label>
+       <label>Title contains<input id="scholarTitle" type="text" placeholder="words in the title"/></label>
+       <label>Journal or venue<input id="scholarVenue" type="text" placeholder="journal or conference name"/></label>
+       <label>DOI<input id="scholarDoi" type="text" placeholder="10.xxxx/xxxxx"/></label>
+      </div>
+      <p class="ub-paper-meta">Tip: press / anywhere on this page to jump to search. A DOI pasted into the main search box is detected automatically.</p>
+     </details>
+     <div class="ub-scholar-filters ub-scholar-main-filters">
+      <label>From year<input id="scholarFrom" type="number" min="1500" max="2100" placeholder="2015"/></label>
+      <label>To year<input id="scholarTo" type="number" min="1500" max="2100" placeholder="2026"/></label>
+      <label>Type<select id="scholarType"><option value="">All types</option><option value="journal-article">Journal article</option><option value="proceedings-article">Conference paper</option><option value="book-chapter">Book chapter</option><option value="posted-content">Preprint</option><option value="dissertation">Dissertation</option></select></label>
+      <label>Sort<select id="scholarSort"><option value="relevance">Most relevant</option><option value="newest">Newest first</option><option value="citations">Most cited</option></select></label>
+      <label class="ub-scholar-check"><input id="scholarOA" type="checkbox"/> Open access only</label>
+      <label class="ub-scholar-check"><input id="scholarUni" type="checkbox" checked/> My university first</label>
+     </div>
+    </div>
+    <p class="ub-scholar-status" id="scholarStatus" role="status">Search millions of scholarly records from inside UniBuddy.</p>
+    <div class="ub-scholar-clusters" id="scholarClusters" aria-label="Result groups"></div>
+    <ul class="ub-scholar-results" id="scholarResults"></ul>
+    <p><button type="button" class="ub-scholar-go" id="scholarMore" hidden>Load more results</button></p>
+    <div class="ub-scholar-panel ub-scholar-alerts"><h2>Search alerts</h2><p class="ub-paper-meta">Save an alert for this search on this device. Email and account alerts are not connected yet, so no messages will be sent.</p><button type="button" class="ub-scholar-tab" id="scholarAlert">Create alert for current search</button><ul id="scholarAlertList"></ul></div>
+    <div class="ub-scholar-saved" id="scholarSaved"></div>
+    <div class="ub-scholar-panel ub-inline-38"><h2>How UniScholar protects integrity</h2><p class="ub-paper-meta">Every record names its authoritative source and retrieval date, and DOI links go to the canonical publisher record. Abstracts are shown in full only where the source licence allows it, and are never shortened or rewritten. Open-access full text is linked with its licence shown; paywalled work shows metadata and a publisher link only, never a copied PDF. Preprints are labelled as not yet peer reviewed, and retraction or correction flags from the source are shown on the record. Citation counts stay labelled by source and date. If something is wrong or should be removed, <a href="report">report it for correction or removal</a>.</p></div>
+    <p class="ub-scholar-credit">UniScholar is UniBuddy’s own research search, built on open scholarly records from Crossref and OpenAlex. It is not Google Scholar and is not affiliated with Google. Google Scholar offers no official public API or embedding, so UniBuddy never copies its results; when you search, your search terms are sent from your browser directly to Crossref and OpenAlex, so those services see the query and your IP address; UniBuddy does not store the query. Each result only carries one small optional link to check the same title on that external site.</p>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="footer wrap">
+    <div>
+     <a aria-label="UniBuddy home" class="brand footer-brand" href="./">
+      <span aria-hidden="true" class="brand-icon"><img src="assets/brand/unibuddy-icon.svg" alt="" width="40" height="40"/></span>
+      <span class="wordmark">
+       Uni<span class="brand-highlight">Buddy</span>
+       <small>
+        Learn better, together
+       </small>
+      </span>
+     </a>
+     <p>
+      A little closer to your goals, together.
+     </p>
+    </div>
+    <nav aria-label="Footer navigation" class="footer-links ub-footer-cols"><div class="ub-footer-col"><h3>Study</h3><a href="courses">Courses</a><a href="library">UniDrive</a><a href="scholar">UniScholar</a><a href="cite">Citations</a><a href="universities">Listed Institutions</a><a href="faculties">Faculties</a><a href="academic">Academic catalogue</a><a href="exam-mode">Exam mode</a></div><div class="ub-footer-col"><h3>You</h3><a href="dashboard">Dashboard</a><a href="saved">Saved</a><a href="request-board">My requests</a><a href="create-video">Create</a><a href="notifications">Notifications</a><a href="profile">Profile</a><a href="settings">Settings</a></div><div class="ub-footer-col"><h3>UniVerse</h3><a href="community">UniVerse</a><a href="messages">UniChat</a><a href="videos">Videos</a><a href="events">Events</a><a href="alumni">Alumni and mentors</a><a href="ai">Ask Buddy</a></div><div class="ub-footer-col"><h3>Support</h3><a href="help">Help</a><a href="report">Report an issue</a><a href="prelaunch">Launch checklist</a><a href="shortcuts">Shortcuts</a><a href="welcome">Welcome</a><a href="search">Search</a></div></nav>
+   </div>
+   <div class="footer-bottom wrap">
+    <span>
+     © UniBuddy
+    </span>
+    <a href="privacy">Privacy</a><a href="terms">Terms</a><a href="policies">Policies</a><a href="transparency">Transparency</a>
+    <span>
+     Designed with students in mind.
+    </span>
+   </div>
+  </footer>
+  <a aria-label="Buddy (not connected to AI)" class="floating-ai" href="ai">Buddy</a>
+  <nav aria-label="Bottom navigation" class="bottom-nav">
+   <a href="./">
+    Home
+   </a>
+   <a href="courses">
+    Courses
+   </a>
+   <a href="earn#create">
+    Upload
+   </a>
+   <a href="ai">
+    Ask Buddy
+   </a>
+   <a href="profile">
+    Profile
+   </a>
+  </nav>
+<script defer src="assets/scholar-boot.js"></script>
+ </body>
+</html>

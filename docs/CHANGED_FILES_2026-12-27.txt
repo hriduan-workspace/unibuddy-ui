@@ -1,0 +1,33 @@
+UniBuddy — changed paths compared to supplied 9d29ca... archive
+Paths are relative to UniBuddy-main/. No repository-only files imported or deleted.
+
+MODIFIED
+PRODUCTION_STATUS.md
+PRODUCTION_STATUS.pdf
+docs/ASSET_MANIFEST.md
+docs/SYNTHETIC_EXTENDED_PROBES.md
+docs/SYNTHETIC_HTTP_GUIDE.md
+public/assets/brand/icon-192.png
+public/assets/brand/icon-512.png
+public/assets/brand/unibuddy-icon.svg
+public/assets/brand/unibuddy-logo.svg
+public/assets/icon.svg
+public/assets/site-polish.css
+scripts/verification/synthetic_http.py
+
+ADDED
+docs/ARCHIVE_VERIFICATION_2026-12-27.md
+docs/CHANGED_FILES_2026-12-27.txt
+docs/LOCAL_BRAND_MOTION_EVIDENCE_2026-12-27.txt
+docs/LOCAL_NPM_EVIDENCE_2026-12-27.txt
+docs/LOCAL_PREFLIGHT_2026-12-27.txt
+docs/LOCAL_SHELL_EVIDENCE_2026-12-27.txt
+docs/LOCAL_UNIT_EVIDENCE_2026-12-27.txt
+docs/archive/previous-build/PRODUCTION_STATUS_9d29ca_input.md
+docs/archive/previous-build/PRODUCTION_STATUS_9d29ca_input.pdf
+scripts/verification/test_verify_archive.py
+scripts/verification/verify_archive.py
+tests/brand-motion-check.cjs
+
+REMOVED
+(none)

@@ -1,0 +1,286 @@
+/* UniBuddy Messages — own-brand academic workspace (uni72 redesign) */
+.ubm{max-width:1280px;margin:0 auto;padding:14px 14px 56px;color:#172554}
+html[data-theme=dark] .ubm{color:#f1f5f9}
+.ubm *{box-sizing:border-box}
+.ubm-hero{position:relative;overflow:hidden;border-radius:26px;padding:22px 22px 18px;background:linear-gradient(120deg,#e0e7ff,#ccfbf1 55%,#fef3c7);color:#172554}
+.ubm-hero:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#4f46e5,#0d9488,#f59e0b)}
+html[data-theme=dark] .ubm-hero{background:linear-gradient(120deg,#1e1b4b,#134e4a 55%,#451a03);color:#f8fafc}
+.ubm-kicker{display:inline-block;padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;font-size:.74rem;font-weight:800;letter-spacing:.06em}
+.ubm h1{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.12;margin:.35em 0 .25em}
+.ubm-hero p{margin:0;max-width:72ch;line-height:1.5}
+.ubm-shell{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px;align-items:start}
+.ubm-panel{background:var(--surface,#fff);border:1px solid rgba(100,116,139,.22);border-radius:22px;padding:16px;box-shadow:0 10px 26px rgba(15,23,42,.07);min-width:0}
+html[data-theme=dark] .ubm-panel{background:#111827}
+.ubm-panel h2{margin:0 0 10px;font-size:1.08rem}
+.ubm-folders{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.ubm-folder{flex:none;display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid rgba(79,70,229,.28);border-radius:999px;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;min-height:42px;white-space:nowrap}
+.ubm-folder .ubm-count{background:rgba(79,70,229,.14);border-radius:999px;padding:0 8px;font-size:.78rem}
+.ubm-folder[aria-selected=true]{background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;border-color:transparent}
+.ubm-folder[aria-selected=true] .ubm-count{background:rgba(255,255,255,.25)}
+.ubm-search{display:block;font-weight:700;margin-bottom:10px}
+.ubm input[type=search],.ubm textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(100,116,139,.45);background:transparent;color:inherit;font:inherit;margin-top:6px}
+.ubm input[type=search]:focus,.ubm textarea:focus{outline:3px solid rgba(245,158,11,.55);outline-offset:1px}
+#ubmList{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.ubm-conv{display:flex;width:100%;text-align:left;gap:11px;align-items:center;padding:12px;border:1px solid rgba(100,116,139,.2);border-radius:18px;background:transparent;color:inherit;font:inherit;cursor:pointer;min-height:64px}
+.ubm-conv:hover{border-color:rgba(13,148,136,.55)}
+.ubm-conv[aria-selected=true]{background:linear-gradient(90deg,rgba(79,70,229,.15),rgba(20,184,166,.15));border-color:rgba(79,70,229,.5)}
+.ubm-conv .ubm-conv-main{min-width:0;flex:1}
+.ubm-conv strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-conv small{display:block;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-conv .ubm-scope{display:inline-block;margin-top:3px;font-size:.72rem;font-weight:800;color:#0d9488}
+html[data-theme=dark] .ubm-conv .ubm-scope{color:#5eead4}
+.ubm-avatar{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:800;background:linear-gradient(135deg,#4f46e5,#14b8a6)}
+.ubm-badge{margin-left:auto;background:#4f46e5;color:#fff;border-radius:999px;padding:1px 9px;font-size:.76rem;font-weight:800;flex:none}
+.ubm-thread-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ubm-thread-head h2{margin:0}
+.ubm-thread-head p{margin:2px 0 0;opacity:.8}
+.ubm-thread{display:grid;gap:10px;margin:14px 0;max-height:540px;overflow:auto;padding:4px 2px}
+.ubm-msg{max-width:min(86%,620px);padding:11px 14px;border-radius:18px 18px 18px 6px;background:#ede9fe;line-height:1.45;overflow-wrap:anywhere}
+html[data-theme=dark] .ubm-msg{background:#1e293b}
+.ubm-msg.own{justify-self:end;border-radius:18px 18px 6px 18px;background:linear-gradient(120deg,#4f46e5,#0d9488);color:#fff}
+.ubm-msg.teacher{border-left:5px solid #f59e0b}
+.ubm-msg.notice{border-left:5px solid #14b8a6}
+.ubm-msg small{display:block;opacity:.78;margin-bottom:3px;font-weight:700}
+.ubm-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ubm-hero .ubm-actions{margin-top:14px}
+.ubm-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;border:1px solid rgba(79,70,229,.35);background:rgba(255,255,255,.75);color:#312e81;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;min-height:42px;white-space:nowrap}
+html[data-theme=dark] .ubm-btn{background:rgba(15,23,42,.6);color:#e0e7ff}
+.ubm-btn:hover{border-color:#0d9488}
+.ubm-btn.primary{background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;border:0}
+.ubm-btn:disabled{opacity:.55;cursor:not-allowed}
+.ubm-btn[aria-pressed=true]{background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;border-color:transparent}
+.ubm-msg .ubm-btn{min-height:36px;padding:6px 12px;font-size:.88rem}
+.ubm-poll button{display:block;width:100%;text-align:left;margin:7px 0;padding:11px 12px;border-radius:12px;border:1px solid rgba(100,116,139,.35);background:transparent;color:inherit;font:inherit;cursor:pointer;position:relative;overflow:hidden}
+.ubm-poll button .ubm-bar{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,rgba(79,70,229,.22),rgba(20,184,166,.22));z-index:0}
+.ubm-poll button span{position:relative;z-index:1}
+.ubm-composer{position:sticky;bottom:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:end;background:var(--surface,#fff);padding:10px;border:1px solid rgba(100,116,139,.25);border-radius:18px;box-shadow:0 12px 28px rgba(15,23,42,.12)}
+html[data-theme=dark] .ubm-composer{background:#111827}
+.ubm-composer label{font-weight:700;font-size:.9rem}
+.ubm-composer textarea{resize:vertical;min-height:48px}
+.ubm-note{opacity:.82;line-height:1.5}
+.ubm-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#172554;color:#fff;padding:12px 20px;border-radius:999px;z-index:200;max-width:92vw;text-align:center;box-shadow:0 14px 34px rgba(15,23,42,.3)}
+@media(min-width:1100px){
+ .ubm-shell{grid-template-columns:230px 320px minmax(0,1fr)}
+ .ubm-folders{flex-direction:column;overflow:visible}
+ .ubm-folder{width:100%;justify-content:space-between}
+ #ubmList{grid-template-columns:minmax(0,1fr)}
+ .ubm-list-panel{order:0}
+}
+@media(max-width:1099px){
+ .ubm-list-panel{order:2}.ubm-thread-panel{order:3}.ubm-folders-panel{order:1}
+}
+@media(max-width:560px){
+ .ubm{padding:10px 10px 48px}.ubm-hero{padding:18px 16px 14px}.ubm-panel{padding:13px}
+ .ubm-msg{max-width:94%}.ubm-btn{padding:8px 12px}
+ .ubm-composer{bottom:76px}
+}
+@media(prefers-reduced-motion:reduce){.ubm *{animation:none!important;transition:none!important}}
+
+/* Founder 2026-12-29 01:21 uni73: Messages rebuilt as a compact
+   app workspace. No giant hero, no stacked panels. Phone: list
+   first, tap opens the thread, Back returns. Desktop: two panes. */
+.ubm{max-width:1240px;padding-top:10px}
+.ubm-topbar{border-radius:22px;padding:16px 18px 12px;background:linear-gradient(120deg,#e0e7ff,#ccfbf1 55%,#fef3c7);color:#172554;box-shadow:0 12px 30px rgba(49,46,129,.12)}
+html[data-theme=dark] .ubm-topbar{background:linear-gradient(120deg,#1e1b4b,#134e4a 55%,#451a03);color:#f8fafc}
+.ubm-topbar-title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ubm-topbar h1{font-size:1.6rem;margin:0;line-height:1.1}
+.ubm-chip{padding:4px 11px;border-radius:999px;background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;font-size:.74rem;font-weight:800}
+.ubm-topbar-actions{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}
+.ubm-topbar-actions::-webkit-scrollbar{display:none}
+.ubm-topbar-actions .ubm-btn{flex:none}
+.ubm-topbar-note{margin:6px 0 2px;font-size:.9rem;opacity:.88;line-height:1.45}
+.ubm-shell{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}
+.ubm-list-panel,.ubm-thread-panel{padding:14px}
+.ubm-search-label{display:block;font-weight:700;font-size:.9rem}
+.ubm-folders{padding:10px 2px 6px}
+.ubm-folder{min-height:38px;padding:7px 13px;font-size:.92rem}
+#ubmList{grid-template-columns:minmax(0,1fr);gap:6px;margin-top:6px}
+.ubm-conv{border:0;border-radius:16px;padding:10px 12px;min-height:62px}
+.ubm-conv:hover{background:rgba(79,70,229,.07)}
+.ubm-shortcuts{opacity:.75;margin:10px 2px 0}
+.ubm-thread-head{gap:10px}
+.ubm-thread-title{min-width:0;flex:1}
+.ubm-thread-title h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-thread-tools{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;width:100%;padding-bottom:2px}
+.ubm-thread-tools::-webkit-scrollbar{display:none}
+.ubm-thread-tools .ubm-btn{flex:none;min-height:38px;padding:7px 13px}
+.ubm-back{display:none}
+.ubm-thread{max-height:none;min-height:280px}
+.ubm-composer{grid-template-columns:minmax(0,1fr) auto;bottom:76px}
+.ubm-composer-tools{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.ubm-composer-tools::-webkit-scrollbar{display:none}
+.ubm-composer-tools .ubm-btn{flex:none;min-height:38px;padding:7px 13px}
+.ubm-draft-label{font-weight:700;font-size:.9rem;min-width:0}
+.ubm-send{align-self:end;min-height:48px;padding:10px 22px}
+@media(min-width:900px){
+ .ubm-shell{grid-template-columns:360px minmax(0,1fr);align-items:start}
+ .ubm-list-panel{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto}
+ .ubm-composer{bottom:12px}
+}
+@media(max-width:899px){
+ .ubm-thread-panel{display:none}
+ .ubm.ubm-open .ubm-list-panel{display:none}
+ .ubm.ubm-open .ubm-thread-panel{display:block}
+ .ubm.ubm-open .ubm-topbar{display:none}
+ .ubm-back{display:inline-flex;flex:none;min-height:40px}
+}
+
+/* Founder 2026-12-29 01:35 uni74: UniChat. Messenger-like compact
+   list, thread and composer in UniBuddy brand. Short icon buttons
+   store every option. Two panes only on a wide screen with a fine
+   pointer, so a phone in desktop-site view can never squeeze the
+   list and thread side by side or overlap the composer. */
+.ubm{max-width:1180px;padding:12px 12px 64px}
+.ubm-topbar{background:var(--surface,#fff);color:#172554;border:1px solid rgba(100,116,139,.18);box-shadow:0 10px 28px rgba(15,23,42,.07);padding:14px 16px 10px}
+html[data-theme=dark] .ubm-topbar{background:#111827;color:#f8fafc}
+.ubm-brand-icon{width:44px;height:44px;border-radius:50%;flex:none}
+.ubm-topbar-title{gap:11px}
+.ubm-topbar-title>div{min-width:0;flex:1}
+.ubm-topbar-title p{margin:1px 0 0;font-size:.88rem;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-topbar h1{font-size:1.45rem}
+.ubm-topbar-actions{gap:6px;padding:10px 0 2px;overflow:visible;flex-wrap:wrap}
+.ubm-short{display:flex;flex-direction:column;align-items:center;gap:3px;width:58px;padding:8px 2px 6px;border:0;border-radius:16px;background:rgba(79,70,229,.07);color:#312e81;font:inherit;font-size:.72rem;font-weight:800;cursor:pointer}
+html[data-theme=dark] .ubm-short{background:rgba(129,140,248,.14);color:#e0e7ff}
+.ubm-short svg{width:21px;height:21px}
+.ubm-short:hover{background:rgba(13,148,136,.14)}
+.ubm-short.primary{background:linear-gradient(135deg,#4f46e5,#0d9488);color:#fff}
+.ubm-topbar-note{font-size:.84rem;margin:8px 0 2px}
+.ubm-shell{gap:12px}
+.ubm-panel{border-radius:24px;padding:12px}
+.ubm-search-label{position:relative;display:block}
+.ubm-search-ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:18px;height:18px;opacity:.55;pointer-events:none}
+.ubm-search-ico svg{width:18px;height:18px}
+.ubm input[type=search]{margin:0;padding:11px 14px 11px 40px;border:0;border-radius:999px;background:rgba(100,116,139,.12)}
+html[data-theme=dark] .ubm input[type=search]{background:rgba(148,163,184,.16)}
+.ubm-folders{padding:10px 0 4px;gap:6px}
+.ubm-folder{min-height:34px;padding:6px 12px;font-size:.86rem;border:0;background:rgba(100,116,139,.1)}
+.ubm-folder[aria-selected=true]{background:linear-gradient(90deg,#4f46e5,#0d9488)}
+#ubmList{gap:2px;margin-top:4px}
+.ubm-conv{gap:12px;padding:9px 10px;min-height:68px;border-radius:18px;align-items:center}
+.ubm-conv .ubm-avatar{width:52px;height:52px;font-size:1rem}
+.ubm-conv strong{font-size:.98rem}
+.ubm-conv small{font-size:.86rem;margin-top:1px}
+.ubm-conv.unread small{opacity:1;font-weight:700}
+.ubm-conv .ubm-scope{font-size:.7rem;margin-top:1px}
+.ubm-conv-meta{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex:none;margin-left:auto}
+.ubm-time{font-size:.72rem;opacity:.6;font-weight:700}
+.ubm-badge{margin:0;min-width:20px;text-align:center;padding:1px 6px}
+.ubm-thread-head{flex-wrap:nowrap;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(100,116,139,.16)}
+.ubm-thread-head .ubm-avatar{width:42px;height:42px}
+.ubm-thread-title h2{font-size:1.02rem}
+.ubm-thread-title p{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-thread-tools{width:auto;margin-left:auto;overflow:visible;gap:2px;padding:0}
+.ubm-tool{width:38px;height:38px;flex:none;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:#4f46e5;cursor:pointer;padding:0}
+html[data-theme=dark] .ubm-tool{color:#a5b4fc}
+.ubm-tool svg{width:20px;height:20px}
+.ubm-tool:hover{background:rgba(79,70,229,.1)}
+.ubm-back{width:38px;height:38px;flex:none;border:0;border-radius:50%;background:rgba(79,70,229,.08);color:#312e81;font-size:1.5rem;line-height:1;cursor:pointer;display:none;place-items:center}
+html[data-theme=dark] .ubm-back{color:#e0e7ff;background:rgba(129,140,248,.16)}
+.ubm-thread{gap:8px;margin:12px 0;min-height:300px}
+.ubm-msg{max-width:min(78%,560px);padding:9px 13px;border-radius:20px 20px 20px 6px;font-size:.95rem}
+.ubm-msg.own{border-radius:20px 20px 6px 20px}
+.ubm-msg small{font-size:.72rem}
+.ubm-msg .ubm-actions{gap:5px;margin-top:7px}
+.ubm-msg .ubm-btn{min-height:28px;padding:3px 10px;font-size:.76rem;border:0;background:rgba(255,255,255,.65)}
+.ubm-msg.own .ubm-btn{background:rgba(255,255,255,.22);color:#fff}
+html[data-theme=dark] .ubm-msg .ubm-btn{background:rgba(148,163,184,.18);color:#e2e8f0}
+.ubm-composer{display:flex;align-items:center;gap:4px;padding:7px 8px;border-radius:999px;bottom:78px}
+.ubm-composer-tools{display:flex;gap:0;flex:none}
+.ubm-composer-tools .ubm-tool{width:36px;height:36px}
+.ubm-buddy-tool img{width:26px;height:26px;border-radius:50%}
+.ubm-draft-label{flex:1;min-width:0}
+.ubm-composer textarea{margin:0;padding:9px 14px;border:0;border-radius:999px;background:rgba(100,116,139,.12);resize:none;min-height:40px;max-height:96px;font-size:.95rem}
+html[data-theme=dark] .ubm-composer textarea{background:rgba(148,163,184,.16)}
+.ubm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ubm-send{width:42px;height:42px;flex:none;display:grid;place-items:center;border:0;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#0d9488);color:#fff;cursor:not-allowed;opacity:.55;padding:0}
+.ubm-send svg{width:19px;height:19px}
+.ubm-note{margin:8px 4px 0;font-size:.82rem}
+@media(min-width:1180px) and (hover:hover) and (pointer:fine){
+ .ubm-shell{grid-template-columns:370px minmax(0,1fr);align-items:start}
+ .ubm-list-panel{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto}
+ .ubm-thread-panel{display:block}
+ .ubm-composer{bottom:12px}
+}
+@media(max-width:1179px),(hover:none){
+ .ubm-shell{grid-template-columns:minmax(0,1fr)}
+ .ubm-list-panel{position:static;max-height:none;overflow:visible}
+ .ubm-thread-panel{display:none}
+ .ubm.ubm-open .ubm-list-panel{display:none}
+ .ubm.ubm-open .ubm-thread-panel{display:block}
+ .ubm.ubm-open .ubm-topbar{display:none}
+ .ubm-back{display:grid}
+}
+@media(max-width:560px){
+ .ubm{padding:8px 8px 56px}
+ .ubm-short{width:52px}
+ .ubm-msg{max-width:86%}
+ .ubm-thread-tools .ubm-tool{width:34px;height:34px}
+ .ubm-composer-tools .ubm-tool{width:32px;height:32px}
+ .ubm-chip{display:none}
+}
+.ubm-short{width:50px}
+.ubm-topbar-actions{gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.ubm-topbar-actions::-webkit-scrollbar{display:none}
+.ubm-composer textarea{line-height:1.35;height:40px}
+@media(max-width:560px){
+ .ubm-thread-head{gap:6px}
+ .ubm-back{width:32px;height:32px}
+ .ubm-thread-head .ubm-avatar{width:36px;height:36px;font-size:.85rem}
+ .ubm-thread-tools .ubm-tool{width:30px;height:30px}
+ .ubm-thread-tools .ubm-tool svg{width:17px;height:17px}
+ .ubm-thread-title h2{font-size:.95rem}
+}
+.ubm-folders{flex-direction:row;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.ubm-folders::-webkit-scrollbar{display:none}
+.ubm-folder{width:auto;flex:none}
+@media(max-width:560px){
+ .ubm-thread-tools .ubm-tool:nth-child(3),.ubm-thread-tools .ubm-tool:nth-child(4),.ubm-thread-tools .ubm-tool:nth-child(5){display:none}
+}
+
+/* Founder 2026-12-29 01:45 uni75: UniChat height never changes.
+   The whole UniChat block is one fixed-height app shell. List and
+   thread scroll inside it, the composer is pinned inside the
+   thread panel, and opening a chat, switching folders, voting in
+   a poll or typing a draft can never grow or shrink the page. */
+.ubm{display:flex;flex-direction:column;height:calc(100dvh - 88px);min-height:560px;max-height:940px;padding-bottom:14px}
+.ubm-topbar{flex:none}
+.ubm-topbar-actions{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.ubm-topbar-actions::-webkit-scrollbar{display:none}
+.ubm-topbar-note{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ubm-shell{flex:1;min-height:0;margin-top:12px;align-items:stretch}
+.ubm-panel{height:100%;min-height:0}
+.ubm-list-panel{display:flex;flex-direction:column;overflow:hidden}
+.ubm-search-label{flex:none}
+.ubm-folders{flex:none;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.ubm-folders::-webkit-scrollbar{display:none}
+#ubmList{flex:1;min-height:0;overflow-y:auto;align-content:start;padding-right:2px}
+.ubm-conv{height:68px;min-height:68px;max-height:68px}
+.ubm-shortcuts{flex:none}
+.ubm-thread-panel{display:none;flex-direction:column;overflow:hidden}
+.ubm-thread-head{flex:none}
+.ubm-thread{flex:1;min-height:0;max-height:none;overflow-y:auto;align-content:start;margin:12px 0}
+.ubm-composer{position:static;flex:none}
+.ubm-composer textarea{height:40px;min-height:40px;max-height:40px;overflow-y:auto}
+.ubm-note{flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:1180px) and (hover:hover) and (pointer:fine){
+ .ubm-thread-panel{display:flex}
+ .ubm-list-panel{position:static;max-height:none}
+}
+@media(max-width:1179px),(hover:none){
+ .ubm.ubm-open .ubm-thread-panel{display:flex}
+}
+@media(max-width:760px){
+ .ubm{height:calc(100dvh - 132px);min-height:520px}
+}
+
+/* Founder 2026-12-29 01:46 uni76: composer can never overlap the
+   poll or any message. Messages scroll inside the thread area
+   with clear space at the end, the composer stays pinned below
+   that area, and the toast floats above the composer without
+   blocking taps. */
+.ubm-thread{scroll-padding-bottom:18px;padding-bottom:18px}
+.ubm-composer{margin-top:2px;box-shadow:0 -6px 18px rgba(15,23,42,.06)}
+.ubm-toast{bottom:calc(168px + env(safe-area-inset-bottom));pointer-events:none;z-index:300}
+@media(min-width:1180px) and (hover:hover) and (pointer:fine){
+ .ubm-toast{bottom:120px}
+}

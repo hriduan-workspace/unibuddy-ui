@@ -1,0 +1,4 @@
+Contact: https://unibuddy-bd.vercel.app/security
+Expires: 2027-06-30T00:00:00.000Z
+Canonical: https://unibuddy-bd.vercel.app/.well-known/security.txt
+Preferred-Languages: en, bn

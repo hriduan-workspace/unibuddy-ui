@@ -1,0 +1,34 @@
+/* UniBuddy messaging preview: Messenger/WhatsApp patterns, UniBuddy brand only */
+.ub-msg-app{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.4fr);border:1px solid var(--ub-line);border-radius:22px;overflow:hidden;background:var(--ub-surface)}
+.ub-msg-list{border-right:1px solid var(--ub-line);display:flex;flex-direction:column;min-width:0}
+.ub-msg-search{padding:14px;border-bottom:1px solid var(--ub-line)}
+.ub-msg-search input{width:100%;min-height:44px;border:1px solid var(--ub-line);border-radius:999px;padding:10px 16px;background:var(--ub-surface-soft);color:var(--ub-ink);font:inherit}
+.ub-msg-threads{display:flex;flex-direction:column;overflow-y:auto}
+.ub-msg-thread{display:flex;gap:12px;align-items:center;text-align:left;padding:13px 16px;border:0;border-bottom:1px solid var(--ub-line);background:transparent;color:var(--ub-ink);cursor:pointer;font:inherit;width:100%}
+.ub-msg-thread:hover,.ub-msg-thread[aria-current="true"]{background:var(--ub-surface-soft)}
+.ub-msg-avatar{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--ub-accent)}
+.ub-msg-thread small{display:block;color:var(--ub-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
+.ub-msg-thread .ub-msg-meta{margin-left:auto;text-align:right;color:var(--ub-muted);font-size:.78rem;flex:none}
+.ub-msg-count{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:999px;background:var(--ub-accent);color:#fff;font-size:.72rem;font-weight:800;padding:0 6px}
+.ub-msg-pane{display:flex;flex-direction:column;min-width:0;min-height:520px}
+.ub-msg-head{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--ub-line)}
+.ub-msg-back{display:none;border:0;background:transparent;color:var(--ub-accent);font-size:1.3rem;cursor:pointer;padding:6px}
+.ub-msg-log{flex:1;display:flex;flex-direction:column;gap:8px;padding:18px 16px;overflow-y:auto;background:var(--ub-surface-soft)}
+.ub-msg-bubble{max-width:76%;padding:10px 14px;border-radius:18px;background:var(--ub-surface);color:var(--ub-ink);border:1px solid var(--ub-line);line-height:1.45}
+.ub-msg-bubble.me{align-self:flex-end;background:var(--ub-accent);color:#fff;border-color:transparent;border-bottom-right-radius:6px}
+.ub-msg-bubble:not(.me){border-bottom-left-radius:6px}
+.ub-msg-bubble small{display:block;opacity:.75;font-size:.72rem;margin-top:4px;text-align:right}
+.ub-msg-day{align-self:center;font-size:.78rem;color:var(--ub-muted);background:var(--ub-surface);border:1px solid var(--ub-line);padding:3px 12px;border-radius:999px}
+.ub-msg-composer{display:flex;gap:10px;align-items:center;padding:12px 14px;border-top:1px solid var(--ub-line)}
+.ub-msg-composer input{flex:1;min-height:46px;border:1px solid var(--ub-line);border-radius:999px;padding:10px 16px;background:var(--ub-surface-soft);color:var(--ub-ink);font:inherit;min-width:0}
+.ub-msg-send{flex:0 0 46px;width:46px;height:46px;border-radius:50%;border:0;background:var(--ub-accent);color:#fff;font-size:1.05rem}
+.ub-msg-send:disabled,.ub-msg-composer input:disabled{opacity:.55}
+@media(max-width:760px){
+ .ub-msg-app{grid-template-columns:1fr;border-radius:18px}
+ .ub-msg-list{border-right:0}
+ .ub-msg-pane{display:none;min-height:70vh}
+ .ub-msg-app.show-thread .ub-msg-list{display:none}
+ .ub-msg-app.show-thread .ub-msg-pane{display:flex}
+ .ub-msg-back{display:block}
+ .ub-msg-bubble{max-width:86%}
+}

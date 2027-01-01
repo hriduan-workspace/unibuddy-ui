@@ -1,0 +1,17 @@
+Relative to supplied synthetic verification partial archive:
+MODIFIED PRODUCTION_STATUS.md
+MODIFIED PRODUCTION_STATUS.pdf
+MODIFIED docs/DISPOSABLE_EXECUTION.md
+MODIFIED docs/SYNTHETIC_HTTP_GUIDE.md
+MODIFIED scripts/verification/synthetic_http.py
+MODIFIED scripts/verification/test_synthetic_http.py
+ADDED docs/archive/previous-build/PRODUCTION_STATUS_input_baseline.pdf (original input status PDF)
+ADDED docs/SYNTHETIC_EXTENDED_PROBES.md
+ADDED docs/LOCAL_TEST_EVIDENCE_CURRENT_DELIVERY.txt
+ADDED docs/LOCAL_NPM_TEST_CURRENT_DELIVERY.txt
+ADDED docs/CHANGED_FILES_CURRENT_DELIVERY.txt
+ADDED scripts/verification/state_and_signed_probes.py
+ADDED scripts/verification/test_state_and_signed_probes.py
+ADDED scripts/verification/mutation_probes.py
+ADDED scripts/verification/test_mutation_probes.py
+No migrations, seeds, frontend files, product features or assets changed.

@@ -1,0 +1,13 @@
+const a=require('../assets/access-model.js');const assert=require('node:assert');
+assert.equal(a.defaultScope,'university');
+assert.equal(a.canAccessFile({universityId:'aiub'},{universityId:'aiub'}),true);
+assert.equal(a.canAccessFile({universityId:'aiub'},{universityId:'nsu'}),false);
+assert.deepEqual(a.allowedScopes('student','course-file'),['university']);
+assert.deepEqual(a.allowedScopes('official','file-attachment'),['university']);
+assert.equal(a.canPost('student','career','nationwide'),true);
+assert.equal(a.canPost('student','assignment','worldwide'),false);
+assert.equal(a.canPost('alumni','mentoring','worldwide'),true);
+assert.equal(a.canPost('faculty','research','nationwide'),true);
+assert.equal(a.canPost('creator','educational-public','worldwide'),true);
+assert.equal(a.buddyCitationAllowed({universityId:'aiub'},{universityId:'nsu',approved:true,rightsCleared:true}),false);
+console.log('access-model PASS');

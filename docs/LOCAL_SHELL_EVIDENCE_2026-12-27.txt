@@ -1,0 +1,5 @@
+
+> unibuddy-web@1.0.0 test:shared-shell
+> node tests/shared-shell-regression.cjs
+
+Shared shell checks: 408; failures: 0

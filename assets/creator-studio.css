@@ -1,0 +1,239 @@
+/* Founder 2026-12-28 21:49 uni52: Creator studio combining the
+   best creator patterns in one UniBuddy workspace. Own brand only.
+   Sample data is labelled. No real money. Backend not connected. */
+.ubcs{--cs-ink:#172554;--cs-muted:#5b6480;--cs-card:#fff;--cs-line:#e3e7f5;--cs-soft:#f2f4fd;--cs-indigo:#4f46e5;--cs-teal:#0d9488;--cs-amber:#d97706;--cs-coral:#e85d4f;color:var(--cs-ink)}
+html[data-theme="dark"] .ubcs{--cs-ink:#eef1ff;--cs-muted:#aab3d6;--cs-card:#171b31;--cs-line:#2b3157;--cs-soft:#1e2342}
+.ubcs-hero{position:relative;overflow:hidden;border-radius:30px;padding:26px;margin:14px 0 16px;background:linear-gradient(120deg,#e6e9ff,#d9f6ef 55%,#fff3d6);box-shadow:0 18px 44px rgba(23,37,84,.14)}
+html[data-theme="dark"] .ubcs-hero{background:linear-gradient(120deg,#232a5e,#0d3b3a 55%,#4a3410)}
+.ubcs-hero::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal),#f4b942)}
+.ubcs-hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:center;position:relative}
+.ubcs-kicker{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.75);color:#3730a3;font-weight:800;font-size:12px;letter-spacing:.04em}
+html[data-theme="dark"] .ubcs-kicker{background:rgba(255,255,255,.12);color:#c7d2fe}
+.ubcs h1{font-size:clamp(28px,4.4vw,44px);line-height:1.08;margin:12px 0 8px}
+.ubcs h1 .grad{background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ubcs-lede{color:var(--cs-muted);max-width:62ch;margin:0 0 16px}
+.ubcs-actions{display:flex;flex-wrap:wrap;gap:10px}
+.ubcs-btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-weight:800;border-radius:999px;padding:11px 18px;color:#fff;background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal));box-shadow:0 10px 24px rgba(79,70,229,.28);transition:transform .18s ease,box-shadow .18s ease}
+.ubcs-btn:hover{transform:translateY(-2px)}
+.ubcs-btn.ghost{background:var(--cs-card);color:var(--cs-ink);border:1px solid var(--cs-line);box-shadow:none}
+.ubcs-btn.small{padding:8px 14px;font-size:14px}
+.ubcs-figure{margin:0}
+.ubcs-figure img{width:100%;height:auto;border-radius:22px;display:block}
+.ubcs-figure figcaption{font-size:13px;color:var(--cs-muted);margin-top:8px;text-align:center}
+.ubcs-status{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ubcs-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--cs-soft);border:1px solid var(--cs-line);font-size:13px;font-weight:700;color:var(--cs-ink)}
+.ubcs-chip .dot{width:8px;height:8px;border-radius:50%;background:var(--cs-amber)}
+.ubcs-chip.ok .dot{background:var(--cs-teal)}
+.ubcs-tabs{display:flex;gap:8px;overflow-x:auto;padding:6px;margin:0 0 16px;background:var(--cs-card);border:1px solid var(--cs-line);border-radius:999px;scrollbar-width:none}
+.ubcs-tabs::-webkit-scrollbar{display:none}
+.ubcs-tab{flex:1 0 auto;border:0;cursor:pointer;background:transparent;color:var(--cs-muted);font-weight:800;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.ubcs-tab[aria-selected="true"]{color:#fff;background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal));box-shadow:0 8px 20px rgba(79,70,229,.3)}
+.ubcs-panel{display:none}
+.ubcs-panel.active{display:block;animation:ubcsIn .3s ease}
+@keyframes ubcsIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ubcs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:14px}
+.ubcs-grid.two{grid-template-columns:1.6fr 1fr}
+.ubcs-grid.three{grid-template-columns:repeat(3,1fr)}
+.ubcs-card{background:var(--cs-card);border:1px solid var(--cs-line);border-radius:24px;padding:20px;box-shadow:0 10px 30px rgba(23,37,84,.07)}
+.ubcs-card h2,.ubcs-card h3{margin:0 0 6px}
+.ubcs-card p{color:var(--cs-muted);margin:0 0 10px}
+.ubcs-kpi .num{font-size:32px;font-weight:900;line-height:1.1}
+.ubcs-kpi .lbl{color:var(--cs-muted);font-weight:700;font-size:13px}
+.ubcs-kpi .delta{font-weight:800;font-size:13px;color:var(--cs-teal)}
+.ubcs-kpi .delta.down{color:var(--cs-coral)}
+.ubcs-sample{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--cs-amber)}
+.ubcs-seg{display:inline-flex;background:var(--cs-soft);border:1px solid var(--cs-line);border-radius:999px;padding:4px;gap:4px}
+.ubcs-seg button{border:0;background:transparent;cursor:pointer;font-weight:800;color:var(--cs-muted);padding:6px 14px;border-radius:999px}
+.ubcs-seg button[aria-pressed="true"]{background:var(--cs-card);color:var(--cs-ink);box-shadow:0 4px 12px rgba(23,37,84,.14)}
+.ubcs-chart{width:100%;height:auto;display:block}
+.ubcs-bar-row{display:grid;grid-template-columns:110px 1fr 52px;gap:10px;align-items:center;margin:10px 0;font-size:14px}
+.ubcs-track{height:12px;border-radius:999px;background:var(--cs-soft);overflow:hidden}
+.ubcs-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal));transition:width .5s ease}
+.ubcs-fill.amber{background:linear-gradient(90deg,#f4b942,var(--cs-coral))}
+.ubcs-table-wrap{overflow-x:auto}
+.ubcs-table{width:100%;border-collapse:collapse;min-width:620px}
+.ubcs-table th,.ubcs-table td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--cs-line);vertical-align:middle}
+.ubcs-table th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--cs-muted)}
+.ubcs-pill{display:inline-block;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:800;background:var(--cs-soft);border:1px solid var(--cs-line)}
+.ubcs-pill.live{color:#047857;background:#d1fae5;border-color:#a7f3d0}
+.ubcs-pill.review{color:#92400e;background:#fef3c7;border-color:#fde68a}
+.ubcs-pill.draft{color:#3730a3;background:#e0e7ff;border-color:#c7d2fe}
+html[data-theme="dark"] .ubcs-pill.live{background:#064e3b;color:#a7f3d0}
+html[data-theme="dark"] .ubcs-pill.review{background:#451a03;color:#fde68a}
+html[data-theme="dark"] .ubcs-pill.draft{background:#312e81;color:#c7d2fe}
+.ubcs-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.ubcs-search{flex:1 1 220px;display:flex;align-items:center;gap:8px;background:var(--cs-soft);border:1px solid var(--cs-line);border-radius:999px;padding:10px 16px}
+.ubcs-search input{border:0;background:transparent;outline:0;width:100%;color:var(--cs-ink);font:inherit}
+.ubcs-fchip{border:1px solid var(--cs-line);background:var(--cs-card);color:var(--cs-muted);font-weight:800;border-radius:999px;padding:8px 14px;cursor:pointer}
+.ubcs-fchip[aria-pressed="true"]{color:#fff;background:var(--cs-indigo);border-color:var(--cs-indigo)}
+.ubcs-form{display:grid;gap:10px}
+.ubcs-form label{font-weight:800;font-size:14px;display:grid;gap:6px}
+.ubcs-form input,.ubcs-form select,.ubcs-form textarea{font:inherit;color:var(--cs-ink);background:var(--cs-soft);border:1px solid var(--cs-line);border-radius:14px;padding:11px 14px;width:100%;box-sizing:border-box}
+.ubcs-idea{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--cs-line)}
+.ubcs-idea:last-child{border-bottom:0}
+.ubcs-idea .grow{flex:1}
+.ubcs-idea button{border:1px solid var(--cs-line);background:var(--cs-card);color:var(--cs-coral);border-radius:999px;padding:5px 12px;font-weight:800;cursor:pointer}
+.ubcs-check{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--cs-line);cursor:pointer}
+.ubcs-check:last-child{border-bottom:0}
+.ubcs-check input{width:20px;height:20px;accent-color:var(--cs-teal);flex:none;margin-top:1px}
+.ubcs-switch-row{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--cs-line)}
+.ubcs-switch-row:last-child{border-bottom:0}
+.ubcs-switch-row p{margin:2px 0 0;font-size:14px}
+.ubcs-switch{position:relative;width:52px;height:30px;flex:none}
+.ubcs-switch input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.ubcs-switch .track{position:absolute;inset:0;border-radius:999px;background:var(--cs-line);transition:background .2s}
+.ubcs-switch .track::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:transform .2s}
+.ubcs-switch input:checked+.track{background:var(--cs-teal)}
+.ubcs-switch input:checked+.track::after{transform:translateX(22px)}
+.ubcs-switch input:focus-visible+.track{outline:3px solid #f4b942;outline-offset:2px}
+.ubcs-range{width:100%;accent-color:var(--cs-indigo)}
+.ubcs-est{font-size:36px;font-weight:900}
+.ubcs-note{border-radius:18px;padding:14px 16px;background:#fff7e0;border:1px solid #fde68a;color:#7c4a03;font-weight:700}
+html[data-theme="dark"] .ubcs-note{background:#3a2a08;border-color:#92600a;color:#fde68a}
+.ubcs-empty{text-align:center;color:var(--cs-muted);padding:22px 10px}
+.ubcs-toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);background:#172554;color:#fff;font-weight:800;padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:200;max-width:92vw;text-align:center}
+.ubcs-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:980px){.ubcs-grid{grid-template-columns:repeat(2,1fr)}.ubcs-grid.two,.ubcs-grid.three{grid-template-columns:1fr}.ubcs-hero-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.ubcs-grid{grid-template-columns:1fr 1fr}.ubcs-hero{padding:20px;border-radius:24px}.ubcs-card{padding:16px;border-radius:20px}.ubcs-bar-row{grid-template-columns:84px 1fr 44px}}
+@media(prefers-reduced-motion:reduce){.ubcs-panel.active{animation:none}.ubcs-btn,.ubcs-fill{transition:none}}
+
+/* Founder 2026-12-28 21:57 uni52: every creator button fits the
+   screen. No sideways scrolling tab row, no cut buttons. */
+.ubcs-tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));overflow:visible;border-radius:26px}
+.ubcs-tab{min-width:0;padding:10px 4px;font-size:clamp(12px,1.6vw,15px);white-space:normal;text-align:center}
+.ubcs-actions .ubcs-btn{justify-content:center;text-align:center}
+.ubcs-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.ubcs-quick button{border:1px solid var(--cs-line);background:var(--cs-card);color:var(--cs-ink);border-radius:20px;padding:14px 6px;cursor:pointer;display:grid;gap:2px;justify-items:center;box-shadow:0 8px 22px rgba(23,37,84,.07);transition:transform .18s ease}
+.ubcs-quick button:hover{transform:translateY(-2px)}
+.ubcs-quick strong{font-size:16px}
+.ubcs-quick span{font-size:12px;color:var(--cs-muted);font-weight:700}
+.ubcs-goal-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ubcs-times{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ubcs-times span{display:grid;gap:2px;justify-items:center;padding:10px 2px;border-radius:16px;background:var(--cs-soft);border:1px solid var(--cs-line);font-size:12px;font-weight:700;color:var(--cs-muted)}
+.ubcs-times strong{font-size:17px;color:var(--cs-ink)}
+.ubcs-times .best{background:linear-gradient(135deg,var(--cs-indigo),var(--cs-teal));color:#fff;border-color:transparent}
+.ubcs-times .best strong{color:#fff}
+.ubcs-templates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ubcs-templates button{border:1px solid var(--cs-line);background:var(--cs-soft);color:var(--cs-ink);font-weight:800;border-radius:16px;padding:10px 6px;cursor:pointer;font-size:13px}
+.ubcs-table-wrap{overflow:visible}
+.ubcs-table{min-width:0}
+.ubcs-tools .ubcs-search{flex:1 1 100%}
+.ubcs-fchip{flex:1 1 0;min-width:0;padding:8px 4px}
+.ubcs-seg{max-width:100%}
+.ubcs-seg button{padding:6px 10px}
+.ub-allinone-strip nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+.ub-allinone-strip nav a{justify-content:center;text-align:center;min-width:0}
+@media(max-width:760px){
+ .ubcs-tabs{grid-template-columns:repeat(12,minmax(0,1fr));border-radius:24px}
+ .ubcs-tab{grid-column:span 3;font-size:13px;padding:10px 2px}
+ .ubcs-tab:nth-child(n+5){grid-column:span 4}
+ .ubcs-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .ubcs-actions .ubcs-btn{padding:11px 4px;font-size:14px}
+ .ubcs-quick{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ .ubcs-quick span{display:none}
+ .ubcs-table th:nth-child(5),.ubcs-table td:nth-child(5),.ubcs-table th:nth-child(6),.ubcs-table td:nth-child(6){display:none}
+ .ubcs-table th,.ubcs-table td{padding:10px 6px;font-size:14px}
+ .ubcs-templates{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:380px){.ubcs-tab{font-size:12px}.ubcs-actions .ubcs-btn{font-size:13px}}
+
+/* uni53: sticky tabs, shorter mobile hero, persistent Create, calendar */
+.ubcs-tabs{position:sticky;top:76px;z-index:40;box-shadow:0 10px 28px rgba(23,37,84,.12)}
+.ubcs-create-wrap{position:fixed;right:16px;bottom:96px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.ubcs-create{border:0;border-radius:999px;padding:14px 22px;font:inherit;font-weight:800;color:#fff;background:linear-gradient(120deg,var(--cs-indigo,#4f46e5),var(--cs-teal,#0d9488));box-shadow:0 14px 34px rgba(23,37,84,.3);cursor:pointer}
+.ubcs-create:focus-visible{outline:3px solid rgba(245,158,11,.65);outline-offset:2px}
+.ubcs-create-menu{display:grid;gap:6px;background:var(--cs-card,#fff);border:1px solid var(--cs-line,#dbe3f5);border-radius:20px;padding:10px;box-shadow:0 18px 44px rgba(23,37,84,.22);max-width:min(260px,calc(100vw - 32px))}
+.ubcs-create-menu button{font:inherit;font-weight:600;text-align:left;border:0;border-radius:12px;padding:11px 14px;background:transparent;color:inherit;cursor:pointer}
+.ubcs-create-menu button:hover{background:rgba(79,70,229,.1)}
+.ubcs-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0}
+.ubcs-cal span{text-align:center;padding:8px 0;border-radius:10px;background:rgba(79,70,229,.06);font-size:13px}
+.ubcs-cal span.head{background:transparent;font-weight:800}
+.ubcs-cal span.today{outline:2px solid var(--cs-teal,#0d9488);font-weight:800}
+.ubcs-cal span.planned{background:linear-gradient(120deg,#4f46e5,#0d9488);color:#fff;font-weight:800}
+.ubcs-cal span.blank{background:transparent}
+@media(max-width:760px){.ubcs-hero{padding:18px}.ubcs-figure{display:none}.ubcs-tabs{top:64px}.ubcs-create-wrap{bottom:150px}}
+
+/* uni54 founder 22:30: creator glitch/overlap fix.
+   Sticky tabs overlapped header/content while chrome hid/showed;
+   Create sat over floating Buddy and its menu was oversized. */
+.ubcs-tabs{position:static;box-shadow:none}
+.ubcs-create-wrap{left:16px;right:auto;bottom:calc(24px + env(safe-area-inset-bottom));align-items:flex-start;z-index:55}
+.ubcs-create{padding:12px 20px;font-size:15px}
+.ubcs-create-menu{width:min(228px,calc(100vw - 32px));max-height:min(52vh,340px);overflow:auto;gap:2px;padding:8px;border-radius:18px}
+.ubcs-create-menu button{padding:9px 12px;font-size:14px;line-height:1.25}
+.ubcs-toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+@media(max-width:760px){
+ .ubcs-tabs{position:static}
+ .ubcs-create-wrap{left:12px;bottom:calc(64px + env(safe-area-inset-bottom))}
+ .ubcs-create{padding:11px 18px}
+ .ubcs-bar-row{grid-template-columns:76px minmax(0,1fr) 42px}
+ .ubcs-card{overflow:hidden}
+ .ubcs h1{font-size:clamp(26px,8vw,34px)}
+}
+
+.ubcs-create-menu{background:#fff;color:#172554}
+html[data-theme="dark"] .ubcs-create-menu{background:#171b31;color:#eef1ff;border-color:#2b3157}
+html[data-theme="dark"] .ubcs-create-menu button:hover{background:rgba(129,140,248,.18)}
+
+/* uni56 founder 22:50: Create section immediately below header */
+.ubcs-create-section{padding:22px 16px 4px;max-width:1180px;margin:auto;scroll-margin-top:96px}
+.ubcs-create-head{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:24px 26px;border-radius:28px;background:linear-gradient(125deg,#eef0ff,#e6fff8 55%,#fff7e0);border:1px solid #dbe3f5;box-shadow:0 18px 44px rgba(23,37,84,.10);color:#172554}
+html[data-theme="dark"] .ubcs-create-head{background:linear-gradient(125deg,#1b2044,#0f2f33 55%,#33270f);border-color:#2b3157;color:#eef1ff}
+.ubcs-create-head h2{font-size:clamp(24px,4vw,38px);margin:6px 0}
+.ubcs-create-head p{opacity:.82;max-width:620px;margin:0}
+.ubcs-create-toggle{flex:0 0 auto;border:0;border-radius:999px;padding:16px 28px;font:inherit;font-size:17px;font-weight:900;color:#fff;background:linear-gradient(120deg,#4f46e5,#0d9488);box-shadow:0 16px 36px rgba(23,37,84,.28);cursor:pointer}
+.ubcs-create-toggle:focus-visible,.ubcs-create-card:focus-visible{outline:3px solid rgba(245,158,11,.75);outline-offset:3px}
+.ubcs-create-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ubcs-create-options[hidden]{display:none}
+.ubcs-create-card{display:grid;gap:8px;padding:22px;border-radius:24px;background:#fff;border:1px solid #dbe3f5;color:#172554;text-decoration:none;box-shadow:0 14px 34px rgba(23,37,84,.08);transition:transform .18s,box-shadow .18s}
+html[data-theme="dark"] .ubcs-create-card{background:#171b31;border-color:#2b3157;color:#eef1ff}
+.ubcs-create-card:hover{transform:translateY(-3px);box-shadow:0 20px 42px rgba(23,37,84,.14)}
+.ubcs-create-card strong{font-size:19px}.ubcs-create-card small{opacity:.78;line-height:1.45}
+.ubcs-create-icon{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#4f46e5,#0d9488)}
+.ubcs-create-icon svg{width:28px;height:28px}
+.ubcs-create-teal .ubcs-create-icon{background:linear-gradient(135deg,#0d9488,#22c55e)}
+.ubcs-create-amber .ubcs-create-icon{background:linear-gradient(135deg,#f59e0b,#f43f5e)}
+.ubcs-create-violet .ubcs-create-icon{background:linear-gradient(135deg,#7c3aed,#4f46e5)}
+.ubcs-create-cyan .ubcs-create-icon{background:linear-gradient(135deg,#0891b2,#0d9488)}
+.ubcs-create-coral .ubcs-create-icon{background:linear-gradient(135deg,#f43f5e,#f59e0b)}
+.ubcs-create-go{font-weight:850;color:#4f46e5}html[data-theme="dark"] .ubcs-create-go{color:#a5b4fc}
+@media(max-width:900px){.ubcs-create-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ubcs-create-head{flex-direction:column;align-items:stretch;padding:20px}.ubcs-create-toggle{width:100%}.ubcs-create-options{grid-template-columns:1fr 1fr;gap:12px}.ubcs-create-card{padding:16px}.ubcs-create-card strong{font-size:16px}}
+@media(max-width:380px){.ubcs-create-options{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ubcs-create-card{transition:none}.ubcs-create-card:hover{transform:none}}
+
+/* uni59 founder 23:44: seven Creator tabs only, icon tabs on
+   mobile, icon plus name on desktop, sticky under the header. */
+.ubcs-tabs{position:relative;top:auto;z-index:45;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;padding:6px;margin:0 0 16px;background:color-mix(in srgb,var(--cs-card) 92%,transparent);backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15);box-shadow:0 14px 34px rgba(23,37,84,.16)}
+.ubcs-tab{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:9px 6px;grid-column:auto!important}
+.ubcs-tab-icon{display:grid;place-items:center;flex:0 0 auto;width:24px;height:24px}
+.ubcs-tab-icon svg{width:23px;height:23px;display:block}
+.ubcs-tab-label{line-height:1}
+.ubcs-tab:hover{background:color-mix(in srgb,var(--cs-indigo) 9%,transparent)}
+.ubcs-tab[aria-selected="true"]:hover{background:linear-gradient(90deg,var(--cs-indigo),var(--cs-teal))}
+.ubcs-tab:focus-visible{outline:3px solid rgba(245,158,11,.75);outline-offset:2px}
+@media(max-width:760px){
+ .ubcs-tabs{grid-template-columns:repeat(7,minmax(0,1fr));border-radius:24px;gap:3px;padding:5px}
+ .ubcs-tab{min-height:52px;padding:8px 2px;border-radius:18px}
+ .ubcs-tab-icon{width:27px;height:27px}
+ .ubcs-tab-icon svg{width:26px;height:26px}
+ .ubcs-tab-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+}
+@media(max-width:380px){.ubcs-tab-icon svg{width:24px;height:24px}.ubcs-tab{min-height:50px}}
+@media(prefers-reduced-motion:reduce){.ubcs-tabs{transition:none}}
+
+/* Fixed state: sticky alone stopped at the Creator section end.
+   The bar now stays under the header for the whole page and
+   returns to its own place when scrolling back up. */
+.ubcs-tabs-wrap{margin:0 0 16px}
+.ubcs-tabs-wrap .ubcs-tabs{margin:0}
+.ubcs-tabs.is-fixed{position:fixed;z-index:45}
+.ubcs-tabs{--cs-ink:#172554;--cs-muted:#5b6480;--cs-card:#fff;--cs-line:#e3e7f5;--cs-indigo:#4f46e5;--cs-teal:#0d9488;color:var(--cs-ink)}
+html[data-theme="dark"] .ubcs-tabs{--cs-ink:#eef1ff;--cs-muted:#aab3d6;--cs-card:#171b31;--cs-line:#2b3157}
+
+/* Uni68 contained Creator card text */
+.ubcs-create-card{min-width:0;box-sizing:border-box;overflow:hidden}
+.ubcs-create-card strong,.ubcs-create-card small,.ubcs-create-go{min-width:0;max-width:100%;overflow-wrap:anywhere;line-height:1.25}
+.ubcs-create-toggle{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;text-align:center;line-height:1.25}
+/* Uni69 Announcement card title never wraps to next row at any width */
+.ubcs-create-card strong{white-space:nowrap;overflow:visible;overflow-wrap:normal;font-size:clamp(12px,4.2vw,19px)}

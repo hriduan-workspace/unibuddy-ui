@@ -1,0 +1,73 @@
+Comparison: attached ZIP (15c78d9d...) -> this delivery archive.
+No repository files were modified or deleted.
+Added (6):
+docs/CHANGED_FILES_THIS_DELIVERY.txt
+docs/COMMIT_COMPARISON_F310547.txt
+docs/LOCAL_TEST_EVIDENCE_2026-12-26_UI.txt
+docs/REPOSITORY_ONLY_FILES_F310547.txt
+docs/archive/previous-build/PRODUCTION_STATUS_input_15c78d9d.pdf
+tests/shared-shell-regression.cjs
+
+Modified (58):
+PRODUCTION_STATUS.md
+PRODUCTION_STATUS.pdf
+docs/SYNTHETIC_EXTENDED_PROBES.md
+docs/SYNTHETIC_HTTP_GUIDE.md
+package.json
+public/404.html
+public/academic.html
+public/admin-money.html
+public/admin-reports.html
+public/admin-review.html
+public/admin-security.html
+public/admin-universities.html
+public/admin-users.html
+public/admin.html
+public/ai.html
+public/alumni.html
+public/ambassadors.html
+public/assets/site-polish.css
+public/brand.html
+public/community.html
+public/course.html
+public/courses.html
+public/dashboard.html
+public/demo/index.html
+public/earn.html
+public/events.html
+public/exam-mode.html
+public/faculties.html
+public/file-viewer.html
+public/help.html
+public/index.html
+public/login.html
+public/low-data.html
+public/messages.html
+public/notifications.html
+public/onboarding.html
+public/post.html
+public/prelaunch.html
+public/profile.html
+public/program.html
+public/report.html
+public/reputation.html
+public/request-board.html
+public/reset-password.html
+public/saved.html
+public/search.html
+public/security.html
+public/settings.html
+public/shortcuts.html
+public/signup.html
+public/terms.html
+public/universities.html
+public/upload.html
+public/verify-email.html
+public/video-player.html
+public/videos.html
+public/welcome.html
+scripts/verification/synthetic_http.py
+
+Deleted from supplied archive (0):
+
+Repository-only cleanup candidates are separately listed in REPOSITORY_ONLY_FILES_F310547.txt.

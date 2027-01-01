@@ -1,0 +1,8 @@
+UniBuddy live probe 2026-12-27 Asia/Dhaka
+Migration 004 commit 6fe8f8a; GitHub Supabase check success.
+Anonymous REST ub_universities/ub_profiles/ub_resources/ub_posts: HTTP 401 permission denied.
+Auth health: HTTP 200. Private bucket anonymous: not found/denied.
+Live site: HTTP 200.
+35-case matrix: still NOT TESTED. No synthetic authenticated users created; no cross-tenant PASS claimed.
+Local npm test: PASS all scripts; browser 408 loads 0 issues; dropdown mobile/desktop PASS; hierarchy 51 routes 0 issues; shared shell 408 failures 0; brand motion PASS.
+Backend website config remains disabled/empty. Vercel/Cloudflare not connected: GitHub Pages 200, no blocker requiring them.

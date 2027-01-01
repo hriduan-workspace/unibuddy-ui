@@ -1,0 +1,33 @@
+const fs = require('node:fs');
+let checks = 0, failures = 0;
+const ok = (c, m) => { checks++; if (!c) { failures++; console.log('FAIL', m); } };
+const read = p => fs.readFileSync(p, 'utf8');
+for (const f of ['ai.html', 'public/ai.html']) {
+  const s = read(f);
+  ok(s.includes('data-buddy-model="Super Buddy"'), f + ' card');
+  ok(s.includes('<option>Super Buddy</option>'), f + ' picker');
+  ok(s.includes('<option value="Super Buddy">Super Buddy</option>'), f + ' planner');
+  ok(/Super Buddy[^<]*not connected|not connected[^<]*Super Buddy|Super Buddy is the premium/.test(s), f + ' honest');
+  ok(s.includes('Expert in everything'), f + ' expert everything');
+  ok(s.includes('combined power of Buddy, DevBuddy, WriteBuddy and StudyBuddy and more'), f + ' combined power');
+  ok(!/best AI model|best-in-the-world|market-best|global-best/i.test(s), f + ' no best claim before benchmarking');
+  ok(!s.includes('Buddy Pro'), f + ' old name absent');
+  ok(s.includes('no payments'), f + ' no payments');
+  for (const n of ['Buddy', 'DevBuddy', 'WriteBuddy', 'StudyBuddy']) ok(s.includes(n), f + ' keeps ' + n);
+  ok(!/Buddy (Nano|Mini|Standard|Think|Vision|Instant)\b/.test(s), f + ' no banned variant');
+}
+const reg = require('../assets/model-registry.js');
+ok(reg.BUDDY_MODELS ? reg.BUDDY_MODELS.some(m => m.displayName === 'Super Buddy') : read('assets/model-registry.js').includes("displayName: 'Super Buddy'"), 'registry Super Buddy');
+const tools = require('../assets/buddy-scholar-tools.js');
+ok(tools.MODELS.includes('Super Buddy'), 'scholar models');
+ok(tools.CAPABILITIES['Super Buddy'].includes('scholar.citedBy'), 'scholar citedBy');
+const c = require('../backend/buddy-readiness/contracts.cjs');
+ok(c.MODELS.join(',') === 'Buddy,DevBuddy,WriteBuddy,StudyBuddy,Super Buddy', 'readiness canonical');
+const models = require('../buddy/models/buddy-models.js');
+ok(JSON.stringify(models).includes('Super Buddy') || read('buddy/models/buddy-models.js').includes("name: 'Super Buddy'"), 'preview models');
+ok(fs.existsSync('buddy/models/prompts/super-buddy.md'), 'prompt file');
+ok(read('docs/SUPER_BUDDY.md').includes('fifth canonical'), 'doc');
+ok(read('assets/catalogue-totals.js').includes("const BUILD = 'uni145'"), 'build marker');
+ok(read('assets/site-ui.js').includes('Super Buddy'), 'search index');
+console.log(`super-buddy: ${checks - failures}/${checks} checks passed`);
+process.exit(failures ? 1 : 0);

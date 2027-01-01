@@ -1,0 +1,62 @@
+
+.ubx{max-width:1180px;margin:0 auto;padding:18px 16px 56px;color:var(--text,#172554)}
+.ubx-hero{border-radius:28px;padding:28px;background:linear-gradient(120deg,#e0e7ff,#ccfbf1 55%,#fef3c7);color:#172554;box-shadow:0 18px 40px rgba(49,46,129,.14)}
+html[data-theme=dark] .ubx-hero{background:linear-gradient(120deg,#1e1b4b,#134e4a 55%,#451a03);color:#f8fafc}
+.ubx-kicker{display:inline-block;padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.04em}
+.ubx h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:.45em 0 .25em;line-height:1.12}
+.ubx h2{font-size:1.25rem;margin:.2em 0 .5em}.ubx p{line-height:1.55}
+.ubx-note{opacity:.85;max-width:72ch}
+.ubx-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ubx-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid rgba(79,70,229,.35);background:rgba(255,255,255,.75);color:#312e81;font-weight:700;text-decoration:none;cursor:pointer;font:inherit;min-height:44px}
+html[data-theme=dark] .ubx-btn{background:rgba(15,23,42,.65);color:#e0e7ff}
+.ubx-btn.primary{background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff;border:0}
+.ubx-btn:disabled{opacity:.55;cursor:not-allowed}
+.ubx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px;margin-top:18px}
+.ubx-card{border-radius:22px;padding:20px;background:var(--surface,#fff);border:1px solid rgba(100,116,139,.25);box-shadow:0 10px 26px rgba(15,23,42,.07);position:relative;overflow:hidden}
+.ubx-card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#4f46e5,#14b8a6,#f59e0b)}
+html[data-theme=dark] .ubx-card{background:#111827}
+.ubx-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}
+.ubx-stat{border-radius:18px;padding:14px;background:rgba(255,255,255,.65);text-align:center}
+html[data-theme=dark] .ubx-stat{background:rgba(15,23,42,.55)}
+.ubx-stat b{display:block;font-size:1.5rem}.ubx-stat span{font-size:.82rem;opacity:.85}
+.ubx-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:18px}
+.ubx label{display:block;font-weight:700;font-size:.9rem}
+.ubx select,.ubx input[type=text],.ubx input[type=search],.ubx input[type=number],.ubx textarea{width:100%;margin-top:6px;padding:11px 12px;border-radius:14px;border:1px solid rgba(100,116,139,.45);background:var(--surface,#fff);color:inherit;font:inherit;min-height:44px;box-sizing:border-box}
+html[data-theme=dark] .ubx select,html[data-theme=dark] .ubx input,html[data-theme=dark] .ubx textarea{background:#0f172a}
+.ubx-badge{display:inline-block;padding:3px 10px;border-radius:999px;background:#e0e7ff;color:#3730a3;font-size:.76rem;font-weight:700;margin:2px 4px 2px 0}
+html[data-theme=dark] .ubx-badge{background:#312e81;color:#e0e7ff}
+.ubx-badge.teal{background:#ccfbf1;color:#115e59}.ubx-badge.amber{background:#fef3c7;color:#92400e}
+.ubx-course h3{margin:.5em 0 .3em;font-size:1.05rem}.ubx-meta{opacity:.82;font-size:.9rem}
+.ubx-empty{text-align:center;padding:36px 18px}
+.ubx-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.ubx-switch{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(100,116,139,.2)}
+.ubx-switch input{width:22px;height:22px;accent-color:#0d9488;flex:none}
+.ubx-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ubx-tab{padding:9px 16px;border-radius:999px;border:1px solid rgba(79,70,229,.35);background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.ubx-tab[aria-selected=true]{background:linear-gradient(90deg,#4f46e5,#0d9488);color:#fff}
+.ubx-timer{font-size:clamp(2.6rem,9vw,4.5rem);font-weight:800;text-align:center;font-variant-numeric:tabular-nums}
+.ubx-check{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid rgba(100,116,139,.18)}
+.ubx-check input{width:20px;height:20px;accent-color:#0d9488;flex:none;margin-top:2px}
+.ubx-flash{min-height:150px;display:grid;place-items:center;text-align:center;font-size:1.15rem;cursor:pointer}
+.ubx-avatar{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:1.8rem;font-weight:800;color:#fff;background:linear-gradient(135deg,#4f46e5,#14b8a6)}
+.ubx-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#172554;color:#fff;padding:12px 20px;border-radius:999px;z-index:200;max-width:92vw;text-align:center}
+@media(max-width:560px){.ubx{padding:12px 10px 48px}.ubx-hero{padding:20px}.ubx-filters{grid-template-columns:1fr 1fr}.ubx-filters .wide{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.ubx *{animation:none!important;transition:none!important}}
+html[data-theme=dark] .ubx{color:#f1f5f9}
+html[data-theme=dark] .ubx-card{color:#f1f5f9}
+html[data-theme=dark] .ubx-card h2,html[data-theme=dark] .ubx-card h3{color:#fff}
+
+.ubx-course{display:flex;flex-direction:column}
+.ubx-course .ubx-actions{margin-top:auto;padding-top:14px}
+.ubx-course h3{overflow-wrap:anywhere}
+@media(max-width:700px){.ubx-grid{grid-template-columns:minmax(0,1fr)}.ubx-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:430px){.ubx-filters{grid-template-columns:minmax(0,1fr)}.ubx-stats{grid-template-columns:1fr 1fr}}
+/* uni78 productive additions */
+.ubx-bar{height:10px;border-radius:999px;background:rgba(100,116,139,.18);overflow:hidden;margin:12px 0}
+.ubx-bar span{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#4f46e5,#0d9488,#f59e0b);transition:width .35s ease}
+.ubx-chiprow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ubx-chip{border:1px solid rgba(100,116,139,.35);background:rgba(79,70,229,.08);color:inherit;border-radius:999px;padding:7px 13px;font:inherit;font-size:.86rem;cursor:pointer}
+.ubx-chip:hover{background:rgba(13,148,136,.16)}
+.ubx-chip.static{cursor:default}
+.ubx-dash .ubx-stats{margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){.ubx-bar span{transition:none}}

@@ -1,0 +1,88 @@
+Compared with the supplied migration-review ZIP; not a Git diff.
+ADDED    backend/supabase/migrations/202612260003_migration_findings.sql
+ADDED    docs/CHANGED_FILES.txt
+ADDED    docs/LOCAL_TEST_EVIDENCE_2026-12-26_FOUNDATION.txt
+ADDED    tests/migration-findings-check.cjs
+MODIFIED PRODUCTION_STATUS.md
+MODIFIED PRODUCTION_STATUS.pdf
+MODIFIED README.md
+MODIFIED backend/README.md
+MODIFIED backend/supabase/tests/tenant_isolation.sql
+MODIFIED docs/ASSET_MANIFEST.md
+MODIFIED docs/INDEPENDENT_MIGRATION_REVIEW_READINESS.md
+MODIFIED docs/SECURE_FOUNDATION_EVIDENCE_MATRIX.csv
+MODIFIED docs/SECURE_FOUNDATION_LIVE_VERIFICATION_PLAN.md
+MODIFIED package.json
+MODIFIED public/404.html
+MODIFIED public/academic.html
+MODIFIED public/admin-money.html
+MODIFIED public/admin-reports.html
+MODIFIED public/admin-review.html
+MODIFIED public/admin-security.html
+MODIFIED public/admin-universities.html
+MODIFIED public/admin-users.html
+MODIFIED public/admin.html
+MODIFIED public/ai.html
+MODIFIED public/alumni.html
+MODIFIED public/ambassadors.html
+MODIFIED public/assets/backend-client.js
+MODIFIED public/assets/brand/icon-192.png
+MODIFIED public/assets/brand/icon-512.png
+MODIFIED public/assets/brand/unibuddy-icon.svg
+MODIFIED public/assets/brand/unibuddy-logo.svg
+MODIFIED public/assets/icon.svg
+MODIFIED public/assets/update.css
+MODIFIED public/brand.html
+MODIFIED public/community.html
+MODIFIED public/course.html
+MODIFIED public/courses.html
+MODIFIED public/dashboard.html
+MODIFIED public/demo/index.html
+MODIFIED public/earn.html
+MODIFIED public/events.html
+MODIFIED public/exam-mode.html
+MODIFIED public/faculties.html
+MODIFIED public/file-viewer.html
+MODIFIED public/help.html
+MODIFIED public/index.html
+MODIFIED public/login.html
+MODIFIED public/low-data.html
+MODIFIED public/messages.html
+MODIFIED public/notifications.html
+MODIFIED public/onboarding.html
+MODIFIED public/post.html
+MODIFIED public/prelaunch.html
+MODIFIED public/profile.html
+MODIFIED public/program.html
+MODIFIED public/report.html
+MODIFIED public/reputation.html
+MODIFIED public/request-board.html
+MODIFIED public/reset-password.html
+MODIFIED public/saved.html
+MODIFIED public/search.html
+MODIFIED public/security.html
+MODIFIED public/settings.html
+MODIFIED public/shortcuts.html
+MODIFIED public/signup.html
+MODIFIED public/terms.html
+MODIFIED public/universities.html
+MODIFIED public/upload.html
+MODIFIED public/verify-email.html
+MODIFIED public/video-player.html
+MODIFIED public/videos.html
+MODIFIED public/welcome.html
+
+CURRENT DELIVERY — partial synthetic HTTP probes; NO-GO
+Added:
+- scripts/verification/synthetic_http.py
+- scripts/verification/test_synthetic_http.py
+- docs/SYNTHETIC_HTTP_GUIDE.md
+- docs/LOCAL_TEST_EVIDENCE_THIS_DELIVERY.txt
+Changed:
+- README.md
+- PRODUCTION_STATUS.md
+- PRODUCTION_STATUS.pdf
+- docs/DISPOSABLE_EXECUTION.md
+- docs/SECURE_FOUNDATION_EVIDENCE_MATRIX.csv (provenance note only; outcomes remain NOT TESTED)
+- docs/CHANGED_FILES.txt (this section)
+No migration, frontend, assets or feature-enable changes in this delivery.

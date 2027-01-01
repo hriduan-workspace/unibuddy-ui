@@ -1,0 +1,143 @@
+test_cli_requires_explicit_live_switch (__main__.Tests.test_cli_requires_explicit_live_switch) ... ok
+test_config_and_evidence_permissions (__main__.Tests.test_config_and_evidence_permissions) ... ok
+test_filtered_are_not_case_passes (__main__.Tests.test_filtered_are_not_case_passes) ... ok
+test_login_identity_failure_stops (__main__.Tests.test_login_identity_failure_stops) ... ok
+test_missing_positive_control (__main__.Tests.test_missing_positive_control) ... ok
+test_storage_positive_and_cross_read (__main__.Tests.test_storage_positive_and_cross_read) ... ok
+test_visible_leak_not_masked_by_missing_control (__main__.Tests.test_visible_leak_not_masked_by_missing_control) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.069s
+
+OK
+
+--- Offline preflight ---
+PASS | browser backend disabled
+PASS | browser supabaseUrl empty
+PASS | browser supabaseAnonKey empty
+PASS | automatic seeds disabled
+PASS | legacy SQL absent
+PASS | 35 unique cases, all NOT TESTED
+SHA256 | backend/supabase/migrations/202612260001_unibuddy_core.sql | 1db5d6c2538f5f53798d25b845f3f00bb9794ba41cab07064d6a57145ad62579
+SHA256 | backend/supabase/migrations/202612260002_account_isolation.sql | 00b4c55ca250055f8e4196ea18f8ff827c7e49cbfb953d20efd5a213b5eebb1a
+SHA256 | backend/supabase/migrations/202612260003_migration_findings.sql | 93cd687469cfa5595200f8c6f7bef77f88dad4d34ca76087de3b4ff327fa3b14
+PASS | exactly three canonical migrations
+PASS | no heuristic service-secret pattern in public files
+LIMITATION | offline source checks only; not an authorization, completeness, or secret audit
+PASS offline preflight smoke test; no live service called
+
+--- Initial npm test (no local server; failure) ---
+
+> unibuddy-web@1.0.0 test
+> npm run test:api && npm run test:account && npm run test:schema && npm run test:migration-findings && npm run test:assets && npm run test:domain && npm run test:browser && npm run test:dropdown && npm run test:hierarchy && npm run test:account-browser
+
+
+> unibuddy-web@1.0.0 test:api
+> node tests/api-check.cjs
+
+Mocked client contract: PASS (no live Supabase/RLS/Storage test)
+
+> unibuddy-web@1.0.0 test:account
+> node tests/account-foundation-check.cjs
+
+Account foundation static + mocked fail-closed checks: PASS (not database execution)
+
+> unibuddy-web@1.0.0 test:schema
+> node tests/schema-check.cjs
+
+Static database guardrails: PASS (SQL was not executed)
+
+> unibuddy-web@1.0.0 test:migration-findings
+> node tests/migration-findings-check.cjs
+
+Migration finding source checks: PASS (not SQL execution or live authorization)
+
+> unibuddy-web@1.0.0 test:assets
+> python3 tests/asset-check.py
+
+Local asset references: PASS (51 HTML routes checked)
+
+> unibuddy-web@1.0.0 test:domain
+> node tests/domain-check.cjs
+
+page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8765/index.html
+Call log:
+  - navigating to "http://127.0.0.1:8765/index.html", waiting until "load"
+
+    at /vercel/sandbox/data/unibuddy-work/UniBuddy-main/tests/domain-check.cjs:15:16 {
+  log: [
+    '  - navigating to "http://127.0.0.1:8765/index.html", waiting until "load"'
+  ],
+  name: 'Error'
+}
+
+--- npm test rerun with local preview server (exit 0) ---
+
+> unibuddy-web@1.0.0 test
+> npm run test:api && npm run test:account && npm run test:schema && npm run test:migration-findings && npm run test:assets && npm run test:domain && npm run test:browser && npm run test:dropdown && npm run test:hierarchy && npm run test:account-browser
+
+
+> unibuddy-web@1.0.0 test:api
+> node tests/api-check.cjs
+
+Mocked client contract: PASS (no live Supabase/RLS/Storage test)
+
+> unibuddy-web@1.0.0 test:account
+> node tests/account-foundation-check.cjs
+
+Account foundation static + mocked fail-closed checks: PASS (not database execution)
+
+> unibuddy-web@1.0.0 test:schema
+> node tests/schema-check.cjs
+
+Static database guardrails: PASS (SQL was not executed)
+
+> unibuddy-web@1.0.0 test:migration-findings
+> node tests/migration-findings-check.cjs
+
+Migration finding source checks: PASS (not SQL execution or live authorization)
+
+> unibuddy-web@1.0.0 test:assets
+> python3 tests/asset-check.py
+
+Local asset references: PASS (51 HTML routes checked)
+
+> unibuddy-web@1.0.0 test:domain
+> node tests/domain-check.cjs
+
+Host-aware canonical, robots and auth-origin checks: PASS
+
+> unibuddy-web@1.0.0 test:browser
+> node tests/browser-check.cjs
+
+Route/theme/viewport loads: 408; interaction and layout issues: 0
+
+> unibuddy-web@1.0.0 test:dropdown
+> node tests/dropdown-regression.cjs
+
+mobile: home overflow, dropdown scroll, selection, no native activation PASS
+desktop: home overflow, dropdown scroll, selection, no native activation PASS
+
+> unibuddy-web@1.0.0 test:hierarchy
+> node tests/hierarchy-check.cjs
+
+Shared shell: 51 routes; universities: 14; faculties: 5; issues: 0
+
+> unibuddy-web@1.0.0 test:account-browser
+> node tests/account-browser-check.cjs
+
+Mocked browser membership cascade and pending submission: PASS (no live auth/RLS)
+
+--- Final probe test rerun after test-fixture cleanup ---
+test_cli_requires_explicit_live_switch (__main__.Tests.test_cli_requires_explicit_live_switch) ... ok
+test_config_and_evidence_permissions (__main__.Tests.test_config_and_evidence_permissions) ... ok
+test_filtered_are_not_case_passes (__main__.Tests.test_filtered_are_not_case_passes) ... ok
+test_login_identity_failure_stops (__main__.Tests.test_login_identity_failure_stops) ... ok
+test_missing_positive_control (__main__.Tests.test_missing_positive_control) ... ok
+test_storage_positive_and_cross_read (__main__.Tests.test_storage_positive_and_cross_read) ... ok
+test_visible_leak_not_masked_by_missing_control (__main__.Tests.test_visible_leak_not_masked_by_missing_control) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.067s
+
+OK

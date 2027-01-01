@@ -1,0 +1,26 @@
+test_ack_required_before_network (test_mutation_probes.Tests.test_ack_required_before_network) ... ok
+test_missing_controls_skip_writes (test_mutation_probes.Tests.test_missing_controls_skip_writes) ... ok
+test_stops_after_changed_fixture (test_mutation_probes.Tests.test_stops_after_changed_fixture) ... ok
+test_unchanged_never_pass (test_mutation_probes.Tests.test_unchanged_never_pass) ... ok
+test_bad_actor_and_sign_ack_rejected (test_state_and_signed_probes.Tests.test_bad_actor_and_sign_ack_rejected) ... ok
+test_leaks_not_hidden_by_missing_control (test_state_and_signed_probes.Tests.test_leaks_not_hidden_by_missing_control) ... ok
+test_missing_controls_inconclusive (test_state_and_signed_probes.Tests.test_missing_controls_inconclusive) ... ok
+test_signed_url_never_in_evidence (test_state_and_signed_probes.Tests.test_signed_url_never_in_evidence) ... ok
+test_state_and_anonymous_probes (test_state_and_signed_probes.Tests.test_state_and_anonymous_probes) ... ok
+test_cli_requires_explicit_live_switch (test_synthetic_http.Tests.test_cli_requires_explicit_live_switch) ... ok
+test_config_and_evidence_permissions (test_synthetic_http.Tests.test_config_and_evidence_permissions) ... ok
+test_filtered_are_not_case_passes (test_synthetic_http.Tests.test_filtered_are_not_case_passes) ... ok
+test_login_identity_failure_stops (test_synthetic_http.Tests.test_login_identity_failure_stops) ... ok
+test_missing_positive_control (test_synthetic_http.Tests.test_missing_positive_control) ... ok
+test_storage_positive_and_cross_read (test_synthetic_http.Tests.test_storage_positive_and_cross_read) ... ok
+test_visible_leak_not_masked_by_missing_control (test_synthetic_http.Tests.test_visible_leak_not_masked_by_missing_control) ... ok
+test_wrong_archive_baseline_rejected (test_synthetic_http.Tests.test_wrong_archive_baseline_rejected) ... ok
+test_invalid_digest_and_missing_archive_fail (test_verify_archive.ArchiveHashTests.test_invalid_digest_and_missing_archive_fail) ... ok
+test_matching_digest (test_verify_archive.ArchiveHashTests.test_matching_digest) ... ok
+test_mismatch_fails (test_verify_archive.ArchiveHashTests.test_mismatch_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.233s
+
+OK
+PASS offline preflight smoke test; no live service called

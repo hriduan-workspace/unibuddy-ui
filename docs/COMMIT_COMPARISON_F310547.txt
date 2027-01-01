@@ -1,0 +1,6 @@
+Commit: f310547c5ce9c2faf0e9c900d12d39a40678f124
+Input ZIP SHA-256: 15c78d9da7827a99356e5a27e18fe7b899d9e1a1dc30eb93c734c48030da08d7
+Commit tracked files: 299; archive files: 179; common paths: 174; byte-identical: 174; different content: 0; commit-only: 125; archive-only: 5.
+Commit-only paths are listed in REPOSITORY_ONLY_FILES_F310547.txt. This is a comparison, not a deletion instruction.
+
+Common paths with different bytes:
