@@ -2133,3 +2133,6 @@ html[data-theme=dark] .ub-path-steps li{background:#26263d;color:#e0e7ff}
 /* Uni142 Block 2 accessibility guards: visible keyboard focus in forced colours and reduced motion. */
 @media (forced-colors: active) { :focus-visible { outline: 3px solid Highlight !important; outline-offset: 3px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+/* Glitch fix verified 2027-01-01: footer bottom band fully visible above floating controls */
+.footer-bottom{padding-bottom:96px!important}
