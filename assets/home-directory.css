@@ -93,3 +93,8 @@
 @media(max-width:900px){.directory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.directory-visual{aspect-ratio:2/1}.directory-copy{padding:10px 12px 12px!important}.directory-grid .directory-copy strong{font-size:14px}.directory-grid .directory-copy small{font-size:11.5px}}
 @media(max-width:360px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}
+
+/* Glitch fixes verified 2027-01-01: footer bottom band fully visible, card subtitle clear of arrow */
+.footer-bottom{padding-bottom:96px!important}
+.directory-copy{padding-right:52px}
+.directory-copy small{display:block}
